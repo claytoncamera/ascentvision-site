@@ -315,6 +315,7 @@ Ascent Vision publishes no testimonials, prices or result figures it cannot show
 - [Is WordPress Good for a Small Business Site? | Ascent Vision](https://ascentvision.org/answers/is-wordpress-good-for-a-small-business-website/): WordPress.org against WordPress.com, what WordPress gives a small business, the upkeep it asks for, and who it usually suits. Upkeep matters most.
 - [Is Yelp Advertising Worth It? | Ascent Vision](https://ascentvision.org/answers/is-yelp-advertising-worth-it/): What Yelp Ads charge for, whether paying changes your reviews, the contract terms to check, and how to judge Yelp by the jobs it actually sends you.
 - [What Is Website Accessibility? | Ascent Vision](https://ascentvision.org/answers/is-your-website-accessible/): Website accessibility means people with disabilities can use your site. What the Justice Department's guidance says, and simple checks any owner can run.
+- [Jobber or Housecall Pro for Service Work | Ascent Vision](https://ascentvision.org/answers/jobber-or-housecall-pro/): Jobber and Housecall Pro compared from their own help centers: quotes, scheduling, invoicing, customer notices and data export, plus demo questions.
 - [Knowledge Panel or Business Profile? | Ascent Vision](https://ascentvision.org/answers/knowledge-panel-or-business-profile/): Google generates knowledge panels itself; a local business claims its Business Profile. How they differ, who can claim each.
 - [Lead vs Prospect vs Qualified Lead | Ascent Vision](https://ascentvision.org/answers/lead-prospect-and-qualified-lead-whats-the-difference/): Plain definitions of a lead, a prospect and a qualified lead for a service business, plus warm and cold leads and what to ask when a report counts leads.
 - [Leads and Marketing Answers | Ascent Vision](https://ascentvision.org/answers/lead-systems/): Every Ascent Vision answer on getting and keeping leads: replying fast, tracking each inquiry to its source, ads, referrals, CRMs, follow-up and what to measure.
@@ -382,7 +383,9 @@ Ascent Vision publishes no testimonials, prices or result figures it cannot show
 - [Custom Software and App Answers | Ascent Vision](https://ascentvision.org/answers/software/): Every Ascent Vision answer on custom software for a business: when to build instead of buy, apps, portals, dashboards, hand-overs, testing and who owns the code.
 - [Someone Is Using Your Business Name Online | Ascent Vision](https://ascentvision.org/answers/someone-is-using-your-business-name-online/): How to tell an impostor from a business with the same name, what the FTC's impersonation rule covers, and the steps that usually help. Not legal advice.
 - [Someone Registered a Domain With Your Name | Ascent Vision](https://ascentvision.org/answers/someone-registered-a-domain-with-your-business-name/): How to tell a squatter from a fair claim, the two routes to a domain that uses your name (ICANN's dispute policy and federal court), and what to do first.
+- [Square or Stripe for a Service Business? | Ascent Vision](https://ascentvision.org/answers/square-or-stripe/): A side-by-side of what Square's and Stripe's own pages say each does for in-person payments, invoices, links and exports, and what to ask first.
 - [Technical Support and Security Answers | Ascent Vision](https://ascentvision.org/answers/technical-support/): Every Ascent Vision answer on keeping a business's technology running: security, scams, devices, accounts, Wi-Fi, email, backups and switching support providers.
+- [Thumbtack or Angi for a Service Business? | Ascent Vision](https://ascentvision.org/answers/thumbtack-or-angi/): A side-by-side of what Thumbtack's and Angi's own pro pages say about getting requests, charges, reviews and pausing, plus what to ask before you sign up.
 - [TikTok Business or Personal Account? | Ascent Vision](https://ascentvision.org/answers/tiktok-business-or-creator-account/): What TikTok's Verified Business Account adds and gives up compared with a General account, how switching works, and who should hold the login.
 - [Upgrade or Rebuild Your Website? | Ascent Vision](https://ascentvision.org/answers/upgrade-or-rebuild-your-website/): When to fix the website you have and when to build a new one: the signs for each, what to keep either way, and the questions to settle first.
 - [Web Designer or Web Developer? | Ascent Vision](https://ascentvision.org/answers/web-designer-or-web-developer-which-do-you-need/): A web designer shapes how a site looks and guides visitors; a developer builds and runs it. Which one a service business usually needs, and what to ask.
@@ -574,6 +577,8 @@ Ascent Vision publishes no testimonials, prices or result figures it cannot show
 - [Will AI Call Businesses for Customers? | Ascent Vision](https://ascentvision.org/answers/will-ai-assistants-contact-businesses-for-customers/): Google Search can already use AI to phone local businesses about prices and availability for a customer. What the calls are and how an owner can respond.
 - [Will AI Replace Google Search? | Ascent Vision](https://ascentvision.org/answers/will-ai-replace-google-search/): No one can say. Google puts AI answers inside Search, and Pew found many U.S. adults read AI summaries and use chatbots to look things up.
 - [Will AI Replace Marketing Agencies? | Ascent Vision](https://ascentvision.org/answers/will-ai-replace-marketing-agencies/): No one can say for sure. What AI now does inside agency work, what still needs a person, and what to ask any agency about how it uses AI.
+- [Wix or Squarespace for a Small Business Site | Ascent Vision](https://ascentvision.org/answers/wix-or-squarespace-for-a-small-business-website/): Wix and Squarespace compared from each company's own help pages: hosting, plan limits, domain transfers and what you can export if you leave.
+- [Wix or WordPress for a Service Business? | Ascent Vision](https://ascentvision.org/answers/wix-or-wordpress-for-a-service-business/): Wix and WordPress compared from each vendor's own help pages: who hosts, who updates, what you can take with you, and what to ask before you choose.
 
 ## Calculators
 
@@ -4189,6 +4194,41 @@ Apple Intelligence is Apple’s AI system for iPhone, iPad and Mac, and Apple’
 
 Full answer: https://ascentvision.org/answers/what-is-apple-intelligence/
 Sources: https://www.apple.com/newsroom/2024/06/introducing-apple-intelligence-for-iphone-ipad-and-mac/ ; https://www.apple.com/apple-intelligence/
+
+### Wix or WordPress for a service business?
+
+Wix and WordPress differ mainly in who runs the site and how easily it moves. Wix hosts it and, its help pages say, applies software updates, but the site must run on Wix's servers. WordPress is open-source software: WordPress.com hosts it for you, while WordPress.org is software you host and look after yourself. Which suits a service business depends on who will do the upkeep and whether you may want to move later.
+
+Full answer: https://ascentvision.org/answers/wix-or-wordpress-for-a-service-business/
+Sources: https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere ; https://wordpress.com/support/com-vs-org/ ; https://wordpress.com/support/export/ ; https://wordpress.org/about/
+
+### Wix or Squarespace for a small business website?
+
+Wix and Squarespace are both hosted website builders, and their own help pages show similar basics with different limits. Wix says a Wix site must run on Wix's servers; Squarespace exports only some content, as a file in WordPress format. Squarespace also ties its premium features to named plans. Which fits depends on the features you need and how likely you are to move later.
+
+Full answer: https://ascentvision.org/answers/wix-or-squarespace-for-a-small-business-website/
+Sources: https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere ; https://support.squarespace.com/hc/en-us/articles/207155658-Is-hosting-included ; https://support.squarespace.com/hc/en-us/articles/115015517328-Premium-features ; https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content
+
+### Jobber or Housecall Pro for a service business?
+
+Jobber and Housecall Pro both describe quotes or estimates, scheduling, invoicing and customer messages in their own help centers, but the details differ. Their pages use the words invoice reminders for different things, and their export pages cover different records. Which suits a service business depends on how your crew schedules, how you get paid and which records you need to take with you.
+
+Full answer: https://ascentvision.org/answers/jobber-or-housecall-pro/
+Sources: https://help.getjobber.com/en/articles/quote-approvals ; https://help.getjobber.com/en/articles/new-schedule ; https://help.getjobber.com/en/articles/invoice-basics ; https://help.getjobber.com/en/articles/invoice-reminders ; https://help.getjobber.com/en/articles/assessment-and-visit-reminders ; https://help.getjobber.com/en/articles/export-client-information/ ; https://help.housecallpro.com/en/articles/918072-estimates-approvals-and-signatures ; https://help.housecallpro.com/en/articles/6367496-how-to-use-the-schedule-tab-calendar ; https://help.housecallpro.com/en/articles/2876243-send-an-invoice ; https://help.housecallpro.com/en/articles/4249157-how-do-i-set-up-invoice-reminders ; https://help.housecallpro.com/en/articles/357613-customer-notifications-overview ; https://help.housecallpro.com/en/articles/6797101-how-to-import-export-jobs-and-customers
+
+### Square or Stripe for a service business?
+
+Square and Stripe can both take cards in person and online, send invoices and payment links, and bill on a schedule, according to each company's own pages. Square's help pages walk through its Dashboard and apps. Stripe's docs offer Dashboard tools that need no code, plus an API and developer kits. Neither page set names one as the right pick for every business, so choose by how you take payment, who will maintain the setup and what you can export.
+
+Full answer: https://ascentvision.org/answers/square-or-stripe/
+Sources: https://squareup.com/help/us/en/article/8387-create-and-send-invoices ; https://squareup.com/help/us/en/article/6692-get-started-with-square-checkout-links ; https://squareup.com/help/us/en/article/7786-get-started-with-tap-to-pay-on-iphone ; https://squareup.com/help/us/en/article/7209-create-a-recurring-invoice-series-online ; https://squareup.com/help/us/en/article/5072-summaries-and-reports-from-the-online-dashboard ; https://docs.stripe.com/invoicing ; https://docs.stripe.com/payment-links ; https://docs.stripe.com/terminal ; https://docs.stripe.com/billing ; https://docs.stripe.com/reports
+
+### Thumbtack or Angi for a service business?
+
+Thumbtack and Angi are both marketplaces where homeowners reach service pros, and their own pages differ on what a pro can do. Angi's help center covers pausing leads, cancelling through its Customer Care team and exporting or printing lead details; the Thumbtack pages read for this comparison do not say. Judge either one by the jobs you win from it, not by the leads it sends.
+
+Full answer: https://ascentvision.org/answers/thumbtack-or-angi/
+Sources: https://www.thumbtack.com/pro ; https://www.thumbtack.com/how-it-works ; https://intercom.help/angi/en/articles/6221483-opportunities-and-leads-frequently-asked-questions ; https://intercom.help/angi/en/articles/11321176-how-a-monthly-budget-works ; https://intercom.help/angi/en/articles/11390766-how-to-cancel-your-angi-agreement ; https://intercom.help/angi/en/articles/11146161-how-to-export-and-print-leads ; https://intercom.help/angi/en/articles/11390652-reviews-frequently-asked-questions ; https://intercom.help/angi/en/articles/6217001-how-to-have-success-with-reviews
 
 ## Calculators
 
