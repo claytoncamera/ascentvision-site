@@ -363,3 +363,29 @@ html:not(.js) .only-nojs { display: block; }
 .site-footer__cols { display: flex; flex-wrap: wrap; gap: 24px 48px; }
 .site-footer nav.site-footer__col { display: flex; flex-direction: column; flex-wrap: nowrap; gap: 6px; }
 .site-footer__h { font-weight: 700; margin: 0 0 4px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+
+/* fiber sales pages (2026-11-25) */
+.pillars--two { grid-template-columns: 1fr 1fr; }
+@media (max-width: 760px) { .pillars--two { grid-template-columns: 1fr; } }
+.pillar .pillar__links { margin: 14px 0 0; }
+.after-steps { margin: 24px 0 0; }
+.section--rule { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--paper-2); }
+.section--rule .head-row { margin-bottom: 0; align-items: center; }
+.section--rule h2 { margin-bottom: 4px; }
+.cols2 { display: grid; gap: clamp(24px, 4vw, 48px); grid-template-columns: 1fr 1fr; align-items: start; }
+@media (max-width: 760px) { .cols2 { grid-template-columns: 1fr; } }
+.cols2 h2 { margin-bottom: 14px; }
+.panel { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: clamp(20px, 3vw, 32px); }
+.panel h2 { margin-bottom: 6px; }
+.rules { list-style: none; margin: 0; padding: 0; counter-reset: rule; display: grid; gap: 0; }
+.rules li { counter-increment: rule; display: grid; grid-template-columns: 44px 1fr; gap: 16px; padding: 22px 0; border-top: 1px solid var(--line); }
+.rules li:last-child { border-bottom: 1px solid var(--line); }
+.rules li::before { content: counter(rule); display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--ink-deep); color: #fff; font-weight: 800; font-size: 0.95rem; }
+.rules h2 { font-size: 1.2rem; margin: 4px 0 6px; }
+.rules p { margin: 0; color: var(--ink-2); }
+.confirm { background: var(--draft); border-top: 1px dashed #b89b00; border-bottom: 1px dashed #b89b00; padding: 16px 0; font-size: 0.9rem; margin-top: 48px; }
+.confirm__h { font-weight: 700; margin: 0 0 6px; }
+.confirm ul { margin: 0; padding-left: 1.2em; }
+.confirm + .site-footer, .cta-band + .confirm { margin-top: 0; }
+.site-nav a { white-space: nowrap; }
+@media (max-width: 420px) { .site-nav { gap: 9px; font-size: 0.8rem; scrollbar-width: none; } .site-nav::-webkit-scrollbar { display: none; } }
