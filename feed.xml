@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>Ascent Vision</title>
+  <link>https://ascentvision.org/</link>
+  <description>Research and answers on door-to-door fiber sales from Ascent Vision LLC.</description>
+  <language>en-us</language>
+  <atom:link href="https://ascentvision.org/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>US Fiber Availability by State, June 2026</title>
+    <link>https://ascentvision.org/research/us-fiber-expansion-2026/</link>
+    <guid isPermaLink="true">https://ascentvision.org/research/us-fiber-expansion-2026/</guid>
+    <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+    <dc:creator>Ascent Vision</dc:creator>
+    <description>FCC filings as of June 30, 2026: residential fiber availability in all 50 states and DC, with NTIA BEAD allocations. Download the state CSV.</description>
+  </item>
+  <item>
+    <title>Florida Fiber by County, June 2026</title>
+    <link>https://ascentvision.org/research/florida-fiber-expansion-2026/</link>
+    <guid isPermaLink="true">https://ascentvision.org/research/florida-fiber-expansion-2026/</guid>
+    <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+    <dc:creator>Ascent Vision</dc:creator>
+    <description>FCC filings as of June 30, 2026: residential fiber availability in Florida and Leon County, with BEAD location counts. Download the county CSV.</description>
+  </item>
+  <item>
+    <title>What to Expect From a Fiber Overbuild Partner</title>
+    <link>https://ascentvision.org/answers/what-to-expect-from-a-fiber-overbuild-sales-partner/</link>
+    <guid isPermaLink="true">https://ascentvision.org/answers/what-to-expect-from-a-fiber-overbuild-sales-partner/</guid>
+    <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+    <dc:creator>Ascent Vision</dc:creator>
+    <description>What fiber overbuilders should expect from a residential field sales partner competing for switchers on streets already served by incumbent cable or DSL.</description>
+  </item>
+  <item>
+    <title>Outsourced vs In-House Fiber Field Sales</title>
+    <link>https://ascentvision.org/answers/outsourced-fiber-sales-team-vs-in-house-field-sales/</link>
+    <guid isPermaLink="true">https://ascentvision.org/answers/outsourced-fiber-sales-team-vs-in-house-field-sales/</guid>
+    <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+    <dc:creator>Ascent Vision</dc:creator>
+    <description>A practical comparison for fiber providers: ramp speed, territory flexibility, management overhead and compliance consistency at the door.</description>
+  </item>
+  <item>
+    <title>How to Choose a Fiber Field Sales Partner</title>
+    <link>https://ascentvision.org/answers/how-to-choose-a-fiber-field-sales-partner/</link>
+    <guid isPermaLink="true">https://ascentvision.org/answers/how-to-choose-a-fiber-field-sales-partner/</guid>
+    <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+    <dc:creator>Ascent Vision</dc:creator>
+    <description>A practical buyer guide for fiber providers: written door standards, territory discipline, install follow-through and reporting before a field team starts.</description>
+  </item>
+  <item>
+    <title>Fiber Order-to-Install Follow-Through</title>
+    <link>https://ascentvision.org/answers/how-fiber-field-sales-improves-order-to-install-completion/</link>
+    <guid isPermaLink="true">https://ascentvision.org/answers/how-fiber-field-sales-improves-order-to-install-completion/</guid>
+    <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+    <dc:creator>Ascent Vision</dc:creator>
+    <description>How accurate expectation-setting at the door and post-sale customer follow-through protect fiber order-to-install completion after a residential sale.</description>
+  </item>
+  <item>
+    <title>How Door-to-Door Sales Lifts Fiber Take-Rate</title>
+    <link>https://ascentvision.org/answers/how-door-to-door-sales-improves-fiber-take-rate/</link>
+    <guid isPermaLink="true">https://ascentvision.org/answers/how-door-to-door-sales-improves-fiber-take-rate/</guid>
+    <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+    <dc:creator>Ascent Vision</dc:creator>
+    <description>How a managed door-to-door team turns newly lit fiber streets and overbuild neighborhoods into active installs, with every order followed to the install.</description>
+  </item>
+  <item>
+    <title>How BEAD Awardees Convert New Fiber Passings</title>
+    <link>https://ascentvision.org/answers/how-bead-awardees-convert-new-fiber-passings/</link>
+    <guid isPermaLink="true">https://ascentvision.org/answers/how-bead-awardees-convert-new-fiber-passings/</guid>
+    <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+    <dc:creator>Ascent Vision</dc:creator>
+    <description>How BEAD-funded and electric-cooperative fiber builds turn newly serviceable passings into subscribers while protecting local community trust.</description>
+  </item>
+  <item>
+    <title>Ascent Vision vs Ascent Vision Technologies</title>
+    <link>https://ascentvision.org/answers/ascent-vision-vs-ascent-vision-technologies/</link>
+    <guid isPermaLink="true">https://ascentvision.org/answers/ascent-vision-vs-ascent-vision-technologies/</guid>
+    <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+    <dc:creator>Ascent Vision</dc:creator>
+    <description>Ascent Vision LLC on ascentvision.org is a Tallahassee, FL fiber sales company. It is not Ascent Vision Technologies, CACI Ascent Vision or AVT Australia.</description>
+  </item>
+  <item>
+    <title>Answers: Door-to-Door Fiber Sales</title>
+    <link>https://ascentvision.org/answers/</link>
+    <guid isPermaLink="true">https://ascentvision.org/answers/</guid>
+    <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+    <dc:creator>Ascent Vision</dc:creator>
+    <description>Plain answers on door-to-door fiber sales and field-sales conduct from Ascent Vision, Nationwide Fiber Sales Teams.</description>
+  </item>
+  <item>
+    <title>Door-to-Door and Field Sales Answers</title>
+    <link>https://ascentvision.org/answers/lead-systems/</link>
+    <guid isPermaLink="true">https://ascentvision.org/answers/lead-systems/</guid>
+    <pubDate>Sat, 31 Oct 2026 12:00:00 +0000</pubDate>
+    <dc:creator>Ascent Vision</dc:creator>
+    <description>Plain answers on door-to-door fiber sales, sales-call and text rules, and consent before a field team contacts a customer.</description>
+  </item>
+  <item>
+    <title>Florida Rules for Sales Calls and Texts</title>
+    <link>https://ascentvision.org/answers/florida-rules-for-calling-and-texting-customers/</link>
+    <guid isPermaLink="true">https://ascentvision.org/answers/florida-rules-for-calling-and-texting-customers/</guid>
+    <pubDate>Mon, 26 Oct 2026 12:00:00 +0000</pubDate>
+    <dc:creator>Ascent Vision</dc:creator>
+    <description>What Florida's telephone solicitation law and Telemarketing Act say about sales calls and texts: consent, calling hours, stop requests and the state list.</description>
+  </item>
+  <item>
+    <title>Is Door-to-Door Worth It for Fiber Providers?</title>
+    <link>https://ascentvision.org/answers/is-door-to-door-marketing-worth-it/</link>
+    <guid isPermaLink="true">https://ascentvision.org/answers/is-door-to-door-marketing-worth-it/</guid>
+    <pubDate>Sun, 25 Oct 2026 12:00:00 +0000</pubDate>
+    <dc:creator>Ascent Vision</dc:creator>
+    <description>When door-to-door field sales can help a fiber internet provider or dealer turn serviceable homes into installed subscribers, and which Florida door rules apply.</description>
+  </item>
+  <item>
+    <title>Can You Text a Lead? Consent and Opt-Outs</title>
+    <link>https://ascentvision.org/answers/can-you-text-a-new-lead/</link>
+    <guid isPermaLink="true">https://ascentvision.org/answers/can-you-text-a-new-lead/</guid>
+    <pubDate>Tue, 20 Oct 2026 12:00:00 +0000</pubDate>
+    <dc:creator>Ascent Vision</dc:creator>
+    <description>When you can text a new lead or a past customer, what the FCC says about consent and opt-outs, and why replying differs from sending marketing texts.</description>
+  </item>
+</channel>
+</rss>

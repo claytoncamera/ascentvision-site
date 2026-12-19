@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 370" role="img" aria-labelledby="bead-fiber-title bead-fiber-desc" aria-label="Top 10 US states by NTIA BEAD allocation, with June 2026 residential fiber share">
+    <style>
+      .chart__label { font: 650 14px/1 Schibsted Grotesk, Segoe UI, sans-serif; fill: #1b2430; }
+      .chart__value { font: 650 13px/1 Schibsted Grotesk, Segoe UI, sans-serif; fill: #3d4754; }
+      .chart__legend { font: 650 12px/1 Schibsted Grotesk, Segoe UI, sans-serif; fill: #5b6472; }
+      .chart__source { font: 500 11px/1 Schibsted Grotesk, Segoe UI, sans-serif; fill: #5b6472; }
+    </style>
+    <title id="bead-fiber-title">Top 10 US states by NTIA BEAD allocation, with June 2026 residential fiber share</title>
+    <desc id="bead-fiber-desc">Texas: BEAD 3,312,616,455.45 dollars, fiber 65.45%. California: BEAD 1,864,136,508.93 dollars, fiber 41.99%. Missouri: BEAD 1,736,302,708.39 dollars, fiber 66.45%. Michigan: BEAD 1,559,362,479.29 dollars, fiber 35.85%. North Carolina: BEAD 1,532,999,481.15 dollars, fiber 59.31%. Virginia: BEAD 1,481,489,572.87 dollars, fiber 63.94%. Alabama: BEAD 1,401,221,901.77 dollars, fiber 62.35%. Louisiana: BEAD 1,355,554,552.94 dollars, fiber 56.89%. Georgia: BEAD 1,307,214,371.30 dollars, fiber 63.25%. Washington: BEAD 1,227,742,066.30 dollars, fiber 38.99%</desc>
+    <text class="chart__legend" x="118" y="13">BEAD allocation</text>
+    <text class="chart__legend" x="254" y="13">Fiber at 100/20</text>
+    <text class="chart__label" x="0" y="38">Texas</text>
+      <rect x="118" y="27" width="120.0" height="12" rx="3" fill="#2557e8"></rect>
+      <rect x="254" y="27" width="51.1" height="12" rx="3" fill="#22c79a"></rect>
+      <text class="chart__value" x="336" y="37">65.45%</text>
+    <text class="chart__label" x="0" y="70">California</text>
+      <rect x="118" y="59" width="67.5" height="12" rx="3" fill="#2557e8"></rect>
+      <rect x="254" y="59" width="32.8" height="12" rx="3" fill="#22c79a"></rect>
+      <text class="chart__value" x="336" y="69">41.99%</text>
+    <text class="chart__label" x="0" y="102">Missouri</text>
+      <rect x="118" y="91" width="62.9" height="12" rx="3" fill="#2557e8"></rect>
+      <rect x="254" y="91" width="51.8" height="12" rx="3" fill="#22c79a"></rect>
+      <text class="chart__value" x="336" y="101">66.45%</text>
+    <text class="chart__label" x="0" y="134">Michigan</text>
+      <rect x="118" y="123" width="56.5" height="12" rx="3" fill="#2557e8"></rect>
+      <rect x="254" y="123" width="28.0" height="12" rx="3" fill="#22c79a"></rect>
+      <text class="chart__value" x="336" y="133">35.85%</text>
+    <text class="chart__label" x="0" y="166">North Carolina</text>
+      <rect x="118" y="155" width="55.5" height="12" rx="3" fill="#2557e8"></rect>
+      <rect x="254" y="155" width="46.3" height="12" rx="3" fill="#22c79a"></rect>
+      <text class="chart__value" x="336" y="165">59.31%</text>
+    <text class="chart__label" x="0" y="198">Virginia</text>
+      <rect x="118" y="187" width="53.7" height="12" rx="3" fill="#2557e8"></rect>
+      <rect x="254" y="187" width="49.9" height="12" rx="3" fill="#22c79a"></rect>
+      <text class="chart__value" x="336" y="197">63.94%</text>
+    <text class="chart__label" x="0" y="230">Alabama</text>
+      <rect x="118" y="219" width="50.8" height="12" rx="3" fill="#2557e8"></rect>
+      <rect x="254" y="219" width="48.6" height="12" rx="3" fill="#22c79a"></rect>
+      <text class="chart__value" x="336" y="229">62.35%</text>
+    <text class="chart__label" x="0" y="262">Louisiana</text>
+      <rect x="118" y="251" width="49.1" height="12" rx="3" fill="#2557e8"></rect>
+      <rect x="254" y="251" width="44.4" height="12" rx="3" fill="#22c79a"></rect>
+      <text class="chart__value" x="336" y="261">56.89%</text>
+    <text class="chart__label" x="0" y="294">Georgia</text>
+      <rect x="118" y="283" width="47.4" height="12" rx="3" fill="#2557e8"></rect>
+      <rect x="254" y="283" width="49.3" height="12" rx="3" fill="#22c79a"></rect>
+      <text class="chart__value" x="336" y="293">63.25%</text>
+    <text class="chart__label" x="0" y="326">Washington</text>
+      <rect x="118" y="315" width="44.5" height="12" rx="3" fill="#2557e8"></rect>
+      <rect x="254" y="315" width="30.4" height="12" rx="3" fill="#22c79a"></rect>
+      <text class="chart__value" x="336" y="325">38.99%</text>
+    <text class="chart__source" x="0" y="364">Source: Ascent Vision, ascentvision.org</text>
+  </svg>

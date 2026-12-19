@@ -261,6 +261,10 @@ p { margin: 0 0 1em; }
 .chart__label { font: 650 14px/1 var(--font); fill: var(--ink); }
 .chart__value { font: 650 13px/1 var(--font); fill: var(--ink-2); }
 .chart__legend { font: 650 12px/1 var(--font); fill: var(--muted); }
+.chart__download { margin: 6px 0 0; }
+.cite-box { margin: 16px 0 24px; padding: 16px 18px; background: var(--paper-2); border: 1px solid var(--line); border-radius: 12px; }
+.cite-box h2 { margin: 0 0 8px; font-size: 1.05rem; }
+.cite-box p { margin: 0; }
 .answer-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
 .answer-list a { display: block; padding: 20px 22px; background: #fff; border: 1px solid var(--line); border-radius: 12px; text-decoration: none; color: inherit; transition: transform 0.15s, box-shadow 0.15s; }
 .answer-list a:hover { transform: translateY(-2px); box-shadow: 0 14px 30px -18px rgba(17, 20, 38, 0.35); }
@@ -356,6 +360,11 @@ html:not(.js) .achip kbd { display: none; }
 .scorecard__opt { display: flex; gap: 8px; align-items: flex-start; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 8px; background: #fff; cursor: pointer; }
 .scorecard__opt:has(input:checked) { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(31, 91, 216, 0.18); }
 .scorecard__opt input { margin-top: 0.25em; }
+.checklist__count { margin: 0 0 12px; }
+.checklist__item { display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; margin: 0 0 10px; border: 1.5px solid var(--line); border-radius: 8px; background: #fff; cursor: pointer; }
+.checklist__item:has(input:checked) { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(31, 91, 216, 0.18); }
+.checklist__item input { margin-top: 0.3em; }
+.checklist textarea { width: 100%; min-height: 10rem; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 8px; font: inherit; color: inherit; background: #fff; }
 @media (max-width: 620px) {
   .calc.scorecard { padding: 16px; }
   .scorecard__opts { grid-template-columns: 1fr; }

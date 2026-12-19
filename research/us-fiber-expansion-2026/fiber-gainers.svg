@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 358 276" role="img" aria-labelledby="fiber-gainers-title fiber-gainers-desc" aria-label="Top 10 US states by residential fiber gain at 100/20 Mbps, December 31, 2025 to June 30, 2026">
+    <style>
+      .chart__label { font: 650 14px/1 Schibsted Grotesk, Segoe UI, sans-serif; fill: #1b2430; }
+      .chart__value { font: 650 13px/1 Schibsted Grotesk, Segoe UI, sans-serif; fill: #3d4754; }
+      .chart__legend { font: 650 12px/1 Schibsted Grotesk, Segoe UI, sans-serif; fill: #5b6472; }
+      .chart__source { font: 500 11px/1 Schibsted Grotesk, Segoe UI, sans-serif; fill: #5b6472; }
+    </style>
+    <title id="fiber-gainers-title">Top 10 US states by residential fiber gain at 100/20 Mbps, December 31, 2025 to June 30, 2026</title>
+    <desc id="fiber-gainers-desc">Wyoming +8.19 pp, New Hampshire +5.53 pp, West Virginia +5.00 pp, Alabama +3.35 pp, Wisconsin +3.32 pp, South Carolina +3.24 pp, Montana +3.19 pp, Hawaii +3.15 pp, Oklahoma +3.10 pp, Louisiana +3.03 pp</desc>
+    <text class="chart__label" x="0" y="22">Wyoming</text>
+      <rect x="118" y="11" width="168.0" height="14" rx="3" fill="#1f8a70"></rect>
+      <text class="chart__value" x="292" y="22">+8.19 pp</text>
+    <text class="chart__label" x="0" y="46">New Hampshire</text>
+      <rect x="118" y="35" width="113.4" height="14" rx="3" fill="#1f8a70"></rect>
+      <text class="chart__value" x="292" y="46">+5.53 pp</text>
+    <text class="chart__label" x="0" y="70">West Virginia</text>
+      <rect x="118" y="59" width="102.6" height="14" rx="3" fill="#1f8a70"></rect>
+      <text class="chart__value" x="292" y="70">+5.00 pp</text>
+    <text class="chart__label" x="0" y="94">Alabama</text>
+      <rect x="118" y="83" width="68.7" height="14" rx="3" fill="#1f8a70"></rect>
+      <text class="chart__value" x="292" y="94">+3.35 pp</text>
+    <text class="chart__label" x="0" y="118">Wisconsin</text>
+      <rect x="118" y="107" width="68.1" height="14" rx="3" fill="#1f8a70"></rect>
+      <text class="chart__value" x="292" y="118">+3.32 pp</text>
+    <text class="chart__label" x="0" y="142">South Carolina</text>
+      <rect x="118" y="131" width="66.5" height="14" rx="3" fill="#1f8a70"></rect>
+      <text class="chart__value" x="292" y="142">+3.24 pp</text>
+    <text class="chart__label" x="0" y="166">Montana</text>
+      <rect x="118" y="155" width="65.4" height="14" rx="3" fill="#1f8a70"></rect>
+      <text class="chart__value" x="292" y="166">+3.19 pp</text>
+    <text class="chart__label" x="0" y="190">Hawaii</text>
+      <rect x="118" y="179" width="64.6" height="14" rx="3" fill="#1f8a70"></rect>
+      <text class="chart__value" x="292" y="190">+3.15 pp</text>
+    <text class="chart__label" x="0" y="214">Oklahoma</text>
+      <rect x="118" y="203" width="63.6" height="14" rx="3" fill="#1f8a70"></rect>
+      <text class="chart__value" x="292" y="214">+3.10 pp</text>
+    <text class="chart__label" x="0" y="238">Louisiana</text>
+      <rect x="118" y="227" width="62.2" height="14" rx="3" fill="#1f8a70"></rect>
+      <text class="chart__value" x="292" y="238">+3.03 pp</text>
+    <text class="chart__source" x="0" y="270">Source: Ascent Vision, ascentvision.org</text>
+  </svg>
