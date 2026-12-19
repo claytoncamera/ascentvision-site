@@ -255,6 +255,12 @@ p { margin: 0 0 1em; }
 .table-wrap.compare table { min-width: 0; }
 .table-wrap.compare tbody th { white-space: normal; }
 .table-wrap.compare td, .table-wrap.compare th { overflow-wrap: anywhere; }
+.chart { margin: 12px 0 20px; max-width: 100%; }
+.chart svg { width: 100%; height: auto; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+.chart figcaption { margin-top: 8px; }
+.chart__label { font: 650 14px/1 var(--font); fill: var(--ink); }
+.chart__value { font: 650 13px/1 var(--font); fill: var(--ink-2); }
+.chart__legend { font: 650 12px/1 var(--font); fill: var(--muted); }
 .answer-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
 .answer-list a { display: block; padding: 20px 22px; background: #fff; border: 1px solid var(--line); border-radius: 12px; text-decoration: none; color: inherit; transition: transform 0.15s, box-shadow 0.15s; }
 .answer-list a:hover { transform: translateY(-2px); box-shadow: 0 14px 30px -18px rgba(17, 20, 38, 0.35); }
