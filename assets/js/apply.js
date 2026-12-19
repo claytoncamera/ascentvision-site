@@ -6,7 +6,8 @@ const form = document.querySelector('form[data-apply]');
 if (form) {
   const $ = (sel) => form.querySelector(sel);
   const $$ = (sel) => [...form.querySelectorAll(sel)];
-  const KEY = 'av_apply';
+  // One saved draft per page (2026-12-18): /apply/ and /partner-with-us/ must not resume each other's step.
+  const KEY = 'av_apply' + (location.pathname === '/work-with-us/' ? '' : ':' + location.pathname);
   const steps = $$('[data-step]');
   const top = $('[data-apply-top]');
   const bar = $$('[data-apply-bar] li');
