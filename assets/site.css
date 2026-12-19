@@ -116,6 +116,7 @@ p { margin: 0 0 1em; }
 .faq__item summary::after { content: '+'; float: right; font-weight: 700; }
 .faq__item[open] summary::after { content: '–'; }
 .faq__item p { color: var(--ink-2); }
+.prose { overflow-wrap: anywhere; }
 .prose h2 { font-size: 1.25rem; margin-top: 1.6em; }
 
 .draft-note { background: var(--draft); border: 1px dashed #b89b00; padding: 8px 12px; border-radius: 6px; font-size: 0.85rem; }
@@ -250,6 +251,7 @@ p { margin: 0 0 1em; }
 .study td.num, .study th.num { white-space: nowrap; text-align: right; }
 .study tbody th[scope="colgroup"] { padding-top: 18px; font-weight: 750; }
 .study caption { caption-side: bottom; text-align: left; padding-top: 8px; }
+.study tr.hq-county th, .study tr.hq-county td { background: #e7eef8; font-weight: 650; }
 .answer-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
 .answer-list a { display: block; padding: 20px 22px; background: #fff; border: 1px solid var(--line); border-radius: 12px; text-decoration: none; color: inherit; transition: transform 0.15s, box-shadow 0.15s; }
 .answer-list a:hover { transform: translateY(-2px); box-shadow: 0 14px 30px -18px rgba(17, 20, 38, 0.35); }
