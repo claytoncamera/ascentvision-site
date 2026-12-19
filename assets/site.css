@@ -262,9 +262,10 @@ p { margin: 0 0 1em; }
 .chart__value { font: 650 13px/1 var(--font); fill: var(--ink-2); }
 .chart__legend { font: 650 12px/1 var(--font); fill: var(--muted); }
 .chart__download { margin: 6px 0 0; }
-.cite-box { margin: 16px 0 24px; padding: 16px 18px; background: var(--paper-2); border: 1px solid var(--line); border-radius: 12px; }
+.cite-box { margin: 16px 0 24px; padding: 16px 18px; background: var(--paper-2); border: 1px solid var(--line); border-radius: 12px; overflow-wrap: anywhere; }
 .cite-box h2 { margin: 0 0 8px; font-size: 1.05rem; }
-.cite-box p { margin: 0; }
+.cite-box p { margin: 0 0 8px; }
+.cite-box p:last-child { margin: 0; }
 .embed-snippet { margin: 12px 0 20px; padding: 14px 16px; background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow-x: auto; }
 .embed-snippet code { font: 0.9rem/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre; }
 .answer-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }

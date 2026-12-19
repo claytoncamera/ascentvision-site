@@ -64,9 +64,16 @@ Ascent Vision publishes no testimonials, prices, pay figures or result figures i
 - [Outsourced vs In-House Fiber Field Sales | Ascent Vision](https://ascentvision.org/answers/outsourced-fiber-sales-team-vs-in-house-field-sales/): A practical comparison for fiber providers: ramp speed, territory flexibility, management overhead and compliance consistency at the door.
 - [What to Expect From a Fiber Overbuild Partner | Ascent Vision](https://ascentvision.org/answers/what-to-expect-from-a-fiber-overbuild-sales-partner/): What fiber overbuilders should expect from a residential field sales partner competing for switchers on streets already served by incumbent cable or DSL.
 
+## Research
+
+- [Croissant metadata (croissant.json)](https://ascentvision.org/research/croissant.json): machine-readable description of both fiber datasets.
+- Zenodo Concept DOI (all versions): https://doi.org/10.5281/zenodo.25432129
+
 ## Research downloads
 
 - [US fiber availability by state CSV](https://ascentvision.org/research/us-fiber-expansion-2026/us-fiber-expansion-2026.csv): the national row plus 50 states and the District of Columbia.
 - [US fiber availability by state JSON](https://ascentvision.org/research/us-fiber-expansion-2026/us-fiber-expansion-2026.json): the same figures as the CSV, with publisher, license and source notes.
 - [Florida fiber availability by county CSV](https://ascentvision.org/research/florida-fiber-expansion-2026/florida-fiber-expansion-2026.csv): the statewide row plus all 67 Florida counties.
 - [Florida fiber availability by county JSON](https://ascentvision.org/research/florida-fiber-expansion-2026/florida-fiber-expansion-2026.json): the same figures as the CSV, with publisher, license and source notes.
+- [Croissant metadata (croissant.json)](https://ascentvision.org/research/croissant.json): machine-readable description of both fiber datasets.
+- Zenodo Concept DOI (all versions): https://doi.org/10.5281/zenodo.25432129

@@ -160,6 +160,8 @@ FCC Broadband Data Collection filings as of June 30, 2026 report fiber at 58.54%
 Full page, with every count and its N: https://ascentvision.org/research/florida-fiber-expansion-2026/
 CSV: https://ascentvision.org/research/florida-fiber-expansion-2026/florida-fiber-expansion-2026.csv
 JSON: https://ascentvision.org/research/florida-fiber-expansion-2026/florida-fiber-expansion-2026.json
+Croissant metadata: https://ascentvision.org/research/croissant.json
+Zenodo Concept DOI: https://doi.org/10.5281/zenodo.25432129
 
 ### US fiber availability by state, June 2026
 
@@ -168,6 +170,11 @@ FCC Broadband Data Collection filings as of June 30, 2026 report fiber at 57.12%
 Full page, with every count and its N: https://ascentvision.org/research/us-fiber-expansion-2026/
 CSV: https://ascentvision.org/research/us-fiber-expansion-2026/us-fiber-expansion-2026.csv
 JSON: https://ascentvision.org/research/us-fiber-expansion-2026/us-fiber-expansion-2026.json
+Croissant metadata: https://ascentvision.org/research/croissant.json
+Zenodo Concept DOI: https://doi.org/10.5281/zenodo.25432129
+
+Croissant metadata: https://ascentvision.org/research/croissant.json
+Zenodo Concept DOI: https://doi.org/10.5281/zenodo.25432129
 
 ## Questions and answers
 

@@ -1,0 +1,714 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileObject": "cr:fileObject",
+    "recordSet": "cr:recordSet",
+    "source": "cr:source",
+    "sc": "https://schema.org/"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "us-fiber-expansion-data",
+  "description": "Fiber broadband availability for the United States by state (national row plus the 50 states and the District of Columbia) and for Florida by county (state row plus 67 counties), compiled by Ascent Vision LLC from FCC Broadband Data Collection filings as of June 30, 2026, with a comparison to December 31, 2025 in the state dataset, and NTIA BEAD program allocations and locations.",
+  "url": "https://ascentvision.org/research/us-fiber-expansion-2026/",
+  "identifier": "https://doi.org/10.5281/zenodo.25432129",
+  "sameAs": [
+    "https://github.com/claytoncamera/us-fiber-expansion-data",
+    "https://doi.org/10.5281/zenodo.25432129",
+    "https://zenodo.org/records/25432130"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "Ascent Vision LLC",
+    "url": "https://ascentvision.org/"
+  },
+  "datePublished": "2026-12-19",
+  "version": "2026.12.0",
+  "keywords": [
+    "broadband",
+    "fiber",
+    "FCC Broadband Data Collection",
+    "BEAD",
+    "United States",
+    "Florida",
+    "open data"
+  ],
+  "citeAs": "Ascent Vision LLC (2026). U.S. Fiber Broadband Expansion & State Coverage Datasets (v2026.12). Zenodo. https://doi.org/10.5281/zenodo.25432129",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/us-fiber-expansion-2026.csv",
+      "name": "data/us-fiber-expansion-2026.csv",
+      "contentUrl": "https://github.com/claytoncamera/us-fiber-expansion-data/raw/main/data/us-fiber-expansion-2026.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "8c40404f57f1e4ba36ce0119dc8d0bcdf4be4b0731e16dfc415bef271e69fa86"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/florida-fiber-expansion-2026.csv",
+      "name": "data/florida-fiber-expansion-2026.csv",
+      "contentUrl": "https://github.com/claytoncamera/us-fiber-expansion-data/raw/main/data/florida-fiber-expansion-2026.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "b0ce6fcc2241c3e8123dff11e2c0cdf9231c5730dfe98c61adc1cca0104eef4f"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "us_fiber_by_state",
+      "name": "us-fiber-expansion-2026",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/geography_type",
+          "name": "geography_type",
+          "description": "Geography level of the row (National, State, or County).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "geography_type"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/geography_id",
+          "name": "geography_id",
+          "description": "FIPS code: 99 = United States, 2-digit state FIPS, 5-digit county FIPS. Stored as text to keep leading zeros.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "geography_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/geography_name",
+          "name": "geography_name",
+          "description": "Name of the geography.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "geography_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/residential_units",
+          "name": "residential_units",
+          "description": "Residential Broadband Serviceable Locations (units), FCC BDC, current vintage.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "residential_units"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/fiber_share_25_3",
+          "name": "fiber_share_25_3",
+          "description": "Share (0-1) of residential units with fiber (FTTP, technology code 50) available at 25/3 Mbps or faster.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fiber_share_25_3"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/fiber_share_100_20",
+          "name": "fiber_share_100_20",
+          "description": "Share (0-1) of residential units with fiber available at 100/20 Mbps or faster.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fiber_share_100_20"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/fiber_share_1000_100",
+          "name": "fiber_share_1000_100",
+          "description": "Share (0-1) of residential units with fiber available at 1000/100 Mbps or faster.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fiber_share_1000_100"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/fiber_pct_25_3",
+          "name": "fiber_pct_25_3",
+          "description": "fiber_share_25_3 expressed as a percentage.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fiber_pct_25_3"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/fiber_pct_100_20",
+          "name": "fiber_pct_100_20",
+          "description": "fiber_share_100_20 expressed as a percentage.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fiber_pct_100_20"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/fiber_pct_1000_100",
+          "name": "fiber_pct_1000_100",
+          "description": "fiber_share_1000_100 expressed as a percentage.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fiber_pct_1000_100"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/fiber_units_100_20_calculated",
+          "name": "fiber_units_100_20_calculated",
+          "description": "round(fiber_share_100_20 * residential_units).",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fiber_units_100_20_calculated"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/residential_units_prior",
+          "name": "residential_units_prior",
+          "description": "Residential units, FCC BDC, prior vintage (December 31, 2025).",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "residential_units_prior"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/fiber_share_100_20_prior",
+          "name": "fiber_share_100_20_prior",
+          "description": "fiber_share_100_20 for the prior vintage (December 31, 2025).",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fiber_share_100_20_prior"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/fiber_pct_100_20_prior",
+          "name": "fiber_pct_100_20_prior",
+          "description": "fiber_share_100_20_prior expressed as a percentage.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fiber_pct_100_20_prior"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/fiber_pp_change_100_20",
+          "name": "fiber_pp_change_100_20",
+          "description": "Percentage-point change in fiber_share_100_20 from December 31, 2025 to June 30, 2026.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fiber_pp_change_100_20"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/fcc_prior_vintage",
+          "name": "fcc_prior_vintage",
+          "description": "Availability date of the prior FCC BDC vintage.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fcc_prior_vintage"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/fcc_prior_file",
+          "name": "fcc_prior_file",
+          "description": "FCC BDC source file name for the prior vintage.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fcc_prior_file"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/bead_allocation_dollars",
+          "name": "bead_allocation_dollars",
+          "description": "NTIA BEAD allocation for the state, in US dollars (announced June 26, 2023). Empty on the national row.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "bead_allocation_dollars"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/hq_state",
+          "name": "hq_state",
+          "description": "true for Florida, the state where Ascent Vision LLC is based.",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "hq_state"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/fcc_vintage",
+          "name": "fcc_vintage",
+          "description": "Availability date of the current FCC BDC vintage.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fcc_vintage"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/fcc_file",
+          "name": "fcc_file",
+          "description": "FCC BDC source file name for the current vintage.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fcc_file"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/fcc_source",
+          "name": "fcc_source",
+          "description": "FCC National Broadband Map data download page.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fcc_source"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/bead_source",
+          "name": "bead_source",
+          "description": "NTIA BEAD state allocation announcement.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "bead_source"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us_fiber_by_state/notes",
+          "name": "notes",
+          "description": "Source, vintage, and method notes for the row.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "data/us-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "notes"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "florida_fiber_by_county",
+      "name": "florida-fiber-expansion-2026",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "florida_fiber_by_county/geography_type",
+          "name": "geography_type",
+          "description": "Geography level of the row (National, State, or County).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "data/florida-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "geography_type"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "florida_fiber_by_county/geography_id",
+          "name": "geography_id",
+          "description": "FIPS code: 99 = United States, 2-digit state FIPS, 5-digit county FIPS. Stored as text to keep leading zeros.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "data/florida-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "geography_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "florida_fiber_by_county/geography_name",
+          "name": "geography_name",
+          "description": "Name of the geography.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "data/florida-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "geography_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "florida_fiber_by_county/residential_units",
+          "name": "residential_units",
+          "description": "Residential Broadband Serviceable Locations (units), FCC BDC, current vintage.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "data/florida-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "residential_units"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "florida_fiber_by_county/fiber_share_25_3",
+          "name": "fiber_share_25_3",
+          "description": "Share (0-1) of residential units with fiber (FTTP, technology code 50) available at 25/3 Mbps or faster.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "data/florida-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fiber_share_25_3"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "florida_fiber_by_county/fiber_share_100_20",
+          "name": "fiber_share_100_20",
+          "description": "Share (0-1) of residential units with fiber available at 100/20 Mbps or faster.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "data/florida-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fiber_share_100_20"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "florida_fiber_by_county/fiber_share_1000_100",
+          "name": "fiber_share_1000_100",
+          "description": "Share (0-1) of residential units with fiber available at 1000/100 Mbps or faster.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "data/florida-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fiber_share_1000_100"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "florida_fiber_by_county/fiber_pct_25_3",
+          "name": "fiber_pct_25_3",
+          "description": "fiber_share_25_3 expressed as a percentage.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "data/florida-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fiber_pct_25_3"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "florida_fiber_by_county/fiber_pct_100_20",
+          "name": "fiber_pct_100_20",
+          "description": "fiber_share_100_20 expressed as a percentage.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "data/florida-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fiber_pct_100_20"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "florida_fiber_by_county/fiber_pct_1000_100",
+          "name": "fiber_pct_1000_100",
+          "description": "fiber_share_1000_100 expressed as a percentage.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "data/florida-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fiber_pct_1000_100"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "florida_fiber_by_county/fiber_units_100_20_calculated",
+          "name": "fiber_units_100_20_calculated",
+          "description": "round(fiber_share_100_20 * residential_units).",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "data/florida-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fiber_units_100_20_calculated"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "florida_fiber_by_county/bead_provisional_locations",
+          "name": "bead_provisional_locations",
+          "description": "Provisional BEAD-eligible locations in the geography (FloridaCommerce provisional award tracker).",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "data/florida-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "bead_provisional_locations"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "florida_fiber_by_county/bead_fiber_locations",
+          "name": "bead_fiber_locations",
+          "description": "Provisional BEAD locations with fiber technology (code 50).",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "data/florida-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "bead_fiber_locations"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "florida_fiber_by_county/hq_county",
+          "name": "hq_county",
+          "description": "true for Leon County, the Florida county where Ascent Vision LLC is based.",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "data/florida-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "hq_county"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "florida_fiber_by_county/fcc_vintage",
+          "name": "fcc_vintage",
+          "description": "Availability date of the current FCC BDC vintage.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "data/florida-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fcc_vintage"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "florida_fiber_by_county/fcc_file",
+          "name": "fcc_file",
+          "description": "FCC BDC source file name for the current vintage.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "data/florida-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fcc_file"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "florida_fiber_by_county/fcc_source",
+          "name": "fcc_source",
+          "description": "FCC National Broadband Map data download page.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "data/florida-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "fcc_source"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "florida_fiber_by_county/notes",
+          "name": "notes",
+          "description": "Source, vintage, and method notes for the row.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "data/florida-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "notes"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
