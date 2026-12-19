@@ -334,6 +334,21 @@ html:not(.js) .achip kbd { display: none; }
 .calc__out dd { margin: 2px 0 0; font-size: 1.2rem; font-weight: 750; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
 .calc.is-invalid .calc__out { opacity: 0.45; }
 .calc .form__error:empty { display: none; }
+.entity { display: grid; gap: 10px; margin: 0 0 1.5em; }
+.entity div { padding: 10px 12px; background: #fff; border: 1px solid var(--line); border-radius: 8px; }
+.entity dt { font-size: 0.85rem; color: var(--muted); font-weight: 600; }
+.entity dd { margin: 2px 0 0; font-weight: 700; }
+.scorecard__q { border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px 12px; margin: 0 0 12px; background: var(--paper); }
+.scorecard__q legend { font-weight: 750; padding: 0 4px; }
+.scorecard__n { display: inline-grid; place-items: center; width: 1.5rem; height: 1.5rem; margin-right: 6px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 0.85rem; }
+.scorecard__opts { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); }
+.scorecard__opt { display: flex; gap: 8px; align-items: flex-start; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 8px; background: #fff; cursor: pointer; }
+.scorecard__opt:has(input:checked) { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(31, 91, 216, 0.18); }
+.scorecard__opt input { margin-top: 0.25em; }
+@media (max-width: 620px) {
+  .calc.scorecard { padding: 16px; }
+  .scorecard__opts { grid-template-columns: 1fr; }
+}
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .only-nojs { display: none; }
 html:not(.js) .only-nojs { display: block; }
