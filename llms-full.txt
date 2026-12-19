@@ -43,7 +43,7 @@ Ascent Vision publishes no testimonials, prices, pay figures or result figures i
 - [BEAD Awardee Fiber Field Sales | Ascent Vision](https://ascentvision.org/providers/bead-awardees/): Door-to-door fiber sales for BEAD awardees and subgrantees: convert newly funded rural and underserved passings into installed residential subscribers nationwide.
 - [Fiber Overbuild Field Sales | Ascent Vision](https://ascentvision.org/providers/overbuild-conversion/): Help fiber providers win residential switchers in neighborhoods already served by incumbent cable or DSL, with every order followed from the door to the install.
 - [In-House vs Outsourced Fiber Field Sales Team | Ascent Vision](https://ascentvision.org/providers/in-house-vs-outsourced-fiber-field-sales/): When an in-house fiber field sales team fits, when an outsourced team fits, and what to compare: standards, training, management, installs and reporting.
-- [Field Sales Teams for Fiber Dealers and Authorized Agents | Ascent Vision](https://ascentvision.org/providers/fiber-dealers/): Managed door-to-door field sales for fiber dealers: standards agreed with the dealer and the provider, and every order followed to the install.
+- [Field Sales Teams for Fiber Dealers | Ascent Vision](https://ascentvision.org/providers/fiber-dealers/): Managed door-to-door field sales for fiber dealers: standards agreed with the dealer and the provider, and every order followed to the install.
 
 ## Company
 
@@ -158,12 +158,16 @@ Tool: https://ascentvision.org/tools/new-market-launch-checklist/
 FCC Broadband Data Collection filings as of June 30, 2026 report fiber at 58.54% of 11,494,552 residential units in Florida at 100/20 Mbps. In Leon County, the headquarters county of Ascent Vision LLC in Tallahassee, FL, the same filing reports fiber at 5.19% of 153,953 residential units. FloridaCommerce's BEAD provisional-award tracker lists 34,881 fiber locations of 73,943 planned award locations statewide, including 608 fiber locations in Leon County.
 
 Full page, with every count and its N: https://ascentvision.org/research/florida-fiber-expansion-2026/
+CSV: https://ascentvision.org/research/florida-fiber-expansion-2026/florida-fiber-expansion-2026.csv
+JSON: https://ascentvision.org/research/florida-fiber-expansion-2026/florida-fiber-expansion-2026.json
 
 ### US fiber availability by state, June 2026
 
 FCC Broadband Data Collection filings as of June 30, 2026 report fiber at 57.12% of 162,337,785 residential units nationwide at 100/20 Mbps. The same filing covers all 50 states and the District of Columbia. In Florida, the headquarters state of Ascent Vision LLC in Tallahassee, FL, fiber reached 58.54% of 11,494,552 residential units. NTIA's BEAD allocations for the 50 states and the District of Columbia, announced June 26, 2023, sum to 40,964,089,337.30 dollars. NTIA's BEAD Progress Dashboard, last refreshed November 3, 2026, reports that all 56 states and territories have NTIA approval of their Final Proposals. The prior FCC filing as of December 31, 2025 reported fiber at 55.81% on the national row.
 
 Full page, with every count and its N: https://ascentvision.org/research/us-fiber-expansion-2026/
+CSV: https://ascentvision.org/research/us-fiber-expansion-2026/us-fiber-expansion-2026.csv
+JSON: https://ascentvision.org/research/us-fiber-expansion-2026/us-fiber-expansion-2026.json
 
 ## Questions and answers
 

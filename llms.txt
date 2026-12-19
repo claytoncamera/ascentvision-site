@@ -43,7 +43,7 @@ Ascent Vision publishes no testimonials, prices, pay figures or result figures i
 - [BEAD Awardee Fiber Field Sales | Ascent Vision](https://ascentvision.org/providers/bead-awardees/): Door-to-door fiber sales for BEAD awardees and subgrantees: convert newly funded rural and underserved passings into installed residential subscribers nationwide.
 - [Fiber Overbuild Field Sales | Ascent Vision](https://ascentvision.org/providers/overbuild-conversion/): Help fiber providers win residential switchers in neighborhoods already served by incumbent cable or DSL, with every order followed from the door to the install.
 - [In-House vs Outsourced Fiber Field Sales Team | Ascent Vision](https://ascentvision.org/providers/in-house-vs-outsourced-fiber-field-sales/): When an in-house fiber field sales team fits, when an outsourced team fits, and what to compare: standards, training, management, installs and reporting.
-- [Field Sales Teams for Fiber Dealers and Authorized Agents | Ascent Vision](https://ascentvision.org/providers/fiber-dealers/): Managed door-to-door field sales for fiber dealers: standards agreed with the dealer and the provider, and every order followed to the install.
+- [Field Sales Teams for Fiber Dealers | Ascent Vision](https://ascentvision.org/providers/fiber-dealers/): Managed door-to-door field sales for fiber dealers: standards agreed with the dealer and the provider, and every order followed to the install.
 
 ## Company
 
@@ -63,3 +63,10 @@ Ascent Vision publishes no testimonials, prices, pay figures or result figures i
 - [Door-to-Door and Field Sales Answers | Ascent Vision](https://ascentvision.org/answers/lead-systems/): Plain answers on door-to-door fiber sales, sales-call and text rules, and consent before a field team contacts a customer.
 - [Outsourced vs In-House Fiber Field Sales | Ascent Vision](https://ascentvision.org/answers/outsourced-fiber-sales-team-vs-in-house-field-sales/): A practical comparison for fiber providers: ramp speed, territory flexibility, management overhead and compliance consistency at the door.
 - [What to Expect From a Fiber Overbuild Partner | Ascent Vision](https://ascentvision.org/answers/what-to-expect-from-a-fiber-overbuild-sales-partner/): What fiber overbuilders should expect from a residential field sales partner competing for switchers on streets already served by incumbent cable or DSL.
+
+## Research downloads
+
+- [US fiber availability by state CSV](https://ascentvision.org/research/us-fiber-expansion-2026/us-fiber-expansion-2026.csv): the national row plus 50 states and the District of Columbia.
+- [US fiber availability by state JSON](https://ascentvision.org/research/us-fiber-expansion-2026/us-fiber-expansion-2026.json): the same figures as the CSV, with publisher, license and source notes.
+- [Florida fiber availability by county CSV](https://ascentvision.org/research/florida-fiber-expansion-2026/florida-fiber-expansion-2026.csv): the statewide row plus all 67 Florida counties.
+- [Florida fiber availability by county JSON](https://ascentvision.org/research/florida-fiber-expansion-2026/florida-fiber-expansion-2026.json): the same figures as the CSV, with publisher, license and source notes.
