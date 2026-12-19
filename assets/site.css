@@ -207,6 +207,7 @@ p { margin: 0 0 1em; }
 .pillar h3 a:hover { text-decoration: underline; }
 .pillar p { color: var(--ink-2); font-size: 1rem; }
 .pillar .ticks { font-size: 0.95rem; margin-top: auto; }
+.pillar .ticks a { display: inline-block; padding: 10px 0; }
 .steps-list { margin: 0 0 1em; padding-left: 1.4em; }
 .steps-list li { margin-bottom: 8px; padding-left: 4px; }
 .steps-list li::marker { color: var(--accent); font-weight: 700; }
@@ -367,6 +368,8 @@ html:not(.js) .only-nojs { display: block; }
 /* fiber sales pages (2026-11-25) */
 .pillars--two { grid-template-columns: 1fr 1fr; }
 @media (max-width: 760px) { .pillars--two { grid-template-columns: 1fr; } }
+.pillars--four { grid-template-columns: 1fr 1fr; }
+@media (max-width: 760px) { .pillars--four { grid-template-columns: 1fr; } }
 .pillar .pillar__links { margin: 14px 0 0; }
 .after-steps { margin: 24px 0 0; }
 .section--rule { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--paper-2); }

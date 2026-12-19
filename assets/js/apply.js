@@ -31,7 +31,7 @@ if (form) {
       if (el.type === 'email') return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value.trim());
       return Boolean(el.value.trim());
     }) &&
-    (step.dataset.step !== 'needs' || answered(step));
+    answered(step);
   const ready = (step) => (step.hasAttribute('data-required') ? requiredDone(step) : true);
 
   // ---- remember answers across a refresh (this tab only) ------------------------------------------------------
@@ -119,10 +119,20 @@ if (form) {
     }
   });
   // forms.js validates and posts; when it sends the visitor to the thanks page, the saved answers go with it.
-  form.addEventListener('submit', () => {
+  form.addEventListener('submit', (e) => {
     // If a required step was skipped by editing the DOM, go there instead of posting a half application.
     const bad = steps.findIndex((s) => s.hasAttribute('data-required') && !requiredDone(s));
-    if (bad >= 0 && bad !== idx) show(bad);
+    if (bad >= 0) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      show(bad);
+      const email = form.elements.email;
+      if (email && steps[bad].contains(email) && email.value.trim() && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.value.trim())) {
+        const err = form.querySelector('.form__error');
+        if (err) { err.textContent = 'Name and a valid email are required.'; err.hidden = false; }
+        email.focus();
+      }
+    }
   });
   form.addEventListener('av:sent', forget);
 
