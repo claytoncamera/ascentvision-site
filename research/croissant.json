@@ -27,7 +27,8 @@
   "sameAs": [
     "https://github.com/claytoncamera/us-fiber-expansion-data",
     "https://doi.org/10.5281/zenodo.25432129",
-    "https://zenodo.org/records/25432130"
+    "https://doi.org/10.5281/zenodo.25434766",
+    "https://huggingface.co/datasets/ascentvision/us-fiber-expansion-data"
   ],
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": {
@@ -36,7 +37,7 @@
     "url": "https://ascentvision.org/"
   },
   "datePublished": "2026-12-19",
-  "version": "2026.12.0",
+  "version": "2026.12.1",
   "keywords": [
     "broadband",
     "fiber",
@@ -46,7 +47,7 @@
     "Florida",
     "open data"
   ],
-  "citeAs": "Ascent Vision LLC (2026). U.S. Fiber Broadband Expansion & State Coverage Datasets (v2026.12). Zenodo. https://doi.org/10.5281/zenodo.25432129",
+  "citeAs": "Ascent Vision LLC (2026). U.S. Fiber Broadband Expansion & State Coverage Datasets (v2026.12.1). Zenodo. https://doi.org/10.5281/zenodo.25432129",
   "distribution": [
     {
       "@type": "cr:FileObject",
