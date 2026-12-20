@@ -23,7 +23,7 @@
       },
       "landingPage": "https://ascentvision.org/research/us-fiber-expansion-2026/",
       "issued": "2026-12-19",
-      "modified": "2026-12-19",
+      "modified": "2026-12-20",
       "spatial": "United States",
       "keyword": [
         "broadband",
@@ -35,7 +35,7 @@
       ],
       "references": [
         "https://doi.org/10.5281/zenodo.25432129",
-        "https://doi.org/10.5281/zenodo.25434766",
+        "https://doi.org/10.5281/zenodo.25455564",
         "https://huggingface.co/datasets/ascentvision/us-fiber-expansion-data",
         "https://www.kaggle.com/datasets/claytoncamera/us-fiber-expansion-data",
         "https://github.com/claytoncamera/us-fiber-expansion-data",
@@ -65,8 +65,8 @@
         },
         {
           "@type": "dcat:Distribution",
-          "title": "Zenodo v2026.12.1 archive",
-          "accessURL": "https://doi.org/10.5281/zenodo.25434766"
+          "title": "Zenodo v2026.12.2 archive",
+          "accessURL": "https://doi.org/10.5281/zenodo.25455564"
         },
         {
           "@type": "dcat:Distribution",
@@ -111,7 +111,7 @@
       ],
       "references": [
         "https://doi.org/10.5281/zenodo.25432129",
-        "https://doi.org/10.5281/zenodo.25434766",
+        "https://doi.org/10.5281/zenodo.25455564",
         "https://huggingface.co/datasets/ascentvision/us-fiber-expansion-data",
         "https://www.kaggle.com/datasets/claytoncamera/us-fiber-expansion-data",
         "https://github.com/claytoncamera/us-fiber-expansion-data",
@@ -141,8 +141,8 @@
         },
         {
           "@type": "dcat:Distribution",
-          "title": "Zenodo v2026.12.1 archive",
-          "accessURL": "https://doi.org/10.5281/zenodo.25434766"
+          "title": "Zenodo v2026.12.2 archive",
+          "accessURL": "https://doi.org/10.5281/zenodo.25455564"
         },
         {
           "@type": "dcat:Distribution",

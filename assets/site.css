@@ -116,6 +116,7 @@ p { margin: 0 0 1em; }
 .faq__item summary::after { content: '+'; float: right; font-weight: 700; }
 .faq__item[open] summary::after { content: '–'; }
 .faq__item p { color: var(--ink-2); }
+.faq__links { margin-top: 0.4em; }
 .prose { overflow-wrap: anywhere; }
 .prose h2 { font-size: 1.25rem; margin-top: 1.6em; }
 
