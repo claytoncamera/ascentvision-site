@@ -90,6 +90,7 @@ Ascent Vision publishes no testimonials, prices, pay figures or result figures i
 ## Research
 
 - [Croissant metadata (croissant.json)](https://ascentvision.org/research/croissant.json): machine-readable description of both fiber datasets.
+- [DCAT-US data catalog (data.json)](https://ascentvision.org/data.json): machine-readable DCAT-US v1.1 catalog of both fiber datasets.
 - Zenodo Concept DOI (all versions): https://doi.org/10.5281/zenodo.25432129
 - Zenodo v2026.12.1 DOI: https://doi.org/10.5281/zenodo.25434766
 - Hugging Face dataset: https://huggingface.co/datasets/ascentvision/us-fiber-expansion-data
@@ -102,6 +103,7 @@ Ascent Vision publishes no testimonials, prices, pay figures or result figures i
 - [Florida fiber availability by county CSV](https://ascentvision.org/research/florida-fiber-expansion-2026/florida-fiber-expansion-2026.csv): the statewide row plus all 67 Florida counties.
 - [Florida fiber availability by county JSON](https://ascentvision.org/research/florida-fiber-expansion-2026/florida-fiber-expansion-2026.json): the same figures as the CSV, with publisher, license and source notes.
 - [Croissant metadata (croissant.json)](https://ascentvision.org/research/croissant.json): machine-readable description of both fiber datasets.
+- [DCAT-US data catalog (data.json)](https://ascentvision.org/data.json): machine-readable DCAT-US v1.1 catalog of both fiber datasets.
 - Zenodo Concept DOI (all versions): https://doi.org/10.5281/zenodo.25432129
 - Zenodo v2026.12.1 DOI: https://doi.org/10.5281/zenodo.25434766
 - Hugging Face dataset: https://huggingface.co/datasets/ascentvision/us-fiber-expansion-data

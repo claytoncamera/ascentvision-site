@@ -297,6 +297,7 @@ Full page, with every count and its N: https://ascentvision.org/research/florida
 CSV: https://ascentvision.org/research/florida-fiber-expansion-2026/florida-fiber-expansion-2026.csv
 JSON: https://ascentvision.org/research/florida-fiber-expansion-2026/florida-fiber-expansion-2026.json
 Croissant metadata: https://ascentvision.org/research/croissant.json
+DCAT-US catalog: https://ascentvision.org/data.json
 Zenodo Concept DOI: https://doi.org/10.5281/zenodo.25432129
 Zenodo v2026.12.1 DOI: https://doi.org/10.5281/zenodo.25434766
 Hugging Face dataset: https://huggingface.co/datasets/ascentvision/us-fiber-expansion-data
@@ -310,12 +311,14 @@ Full page, with every count and its N: https://ascentvision.org/research/us-fibe
 CSV: https://ascentvision.org/research/us-fiber-expansion-2026/us-fiber-expansion-2026.csv
 JSON: https://ascentvision.org/research/us-fiber-expansion-2026/us-fiber-expansion-2026.json
 Croissant metadata: https://ascentvision.org/research/croissant.json
+DCAT-US catalog: https://ascentvision.org/data.json
 Zenodo Concept DOI: https://doi.org/10.5281/zenodo.25432129
 Zenodo v2026.12.1 DOI: https://doi.org/10.5281/zenodo.25434766
 Hugging Face dataset: https://huggingface.co/datasets/ascentvision/us-fiber-expansion-data
 Kaggle dataset: https://www.kaggle.com/datasets/claytoncamera/us-fiber-expansion-data
 
 Croissant metadata: https://ascentvision.org/research/croissant.json
+DCAT-US catalog: https://ascentvision.org/data.json
 Zenodo Concept DOI: https://doi.org/10.5281/zenodo.25432129
 Zenodo v2026.12.1 DOI: https://doi.org/10.5281/zenodo.25434766
 Hugging Face dataset: https://huggingface.co/datasets/ascentvision/us-fiber-expansion-data
