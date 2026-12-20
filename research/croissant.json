@@ -28,7 +28,8 @@
     "https://github.com/claytoncamera/us-fiber-expansion-data",
     "https://doi.org/10.5281/zenodo.25432129",
     "https://doi.org/10.5281/zenodo.25434766",
-    "https://huggingface.co/datasets/ascentvision/us-fiber-expansion-data"
+    "https://huggingface.co/datasets/ascentvision/us-fiber-expansion-data",
+    "https://www.kaggle.com/datasets/claytoncamera/us-fiber-expansion-data"
   ],
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": {

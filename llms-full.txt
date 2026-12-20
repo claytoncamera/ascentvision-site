@@ -300,6 +300,7 @@ Croissant metadata: https://ascentvision.org/research/croissant.json
 Zenodo Concept DOI: https://doi.org/10.5281/zenodo.25432129
 Zenodo v2026.12.1 DOI: https://doi.org/10.5281/zenodo.25434766
 Hugging Face dataset: https://huggingface.co/datasets/ascentvision/us-fiber-expansion-data
+Kaggle dataset: https://www.kaggle.com/datasets/claytoncamera/us-fiber-expansion-data
 
 ### US fiber availability by state, June 2026
 
@@ -312,11 +313,13 @@ Croissant metadata: https://ascentvision.org/research/croissant.json
 Zenodo Concept DOI: https://doi.org/10.5281/zenodo.25432129
 Zenodo v2026.12.1 DOI: https://doi.org/10.5281/zenodo.25434766
 Hugging Face dataset: https://huggingface.co/datasets/ascentvision/us-fiber-expansion-data
+Kaggle dataset: https://www.kaggle.com/datasets/claytoncamera/us-fiber-expansion-data
 
 Croissant metadata: https://ascentvision.org/research/croissant.json
 Zenodo Concept DOI: https://doi.org/10.5281/zenodo.25432129
 Zenodo v2026.12.1 DOI: https://doi.org/10.5281/zenodo.25434766
 Hugging Face dataset: https://huggingface.co/datasets/ascentvision/us-fiber-expansion-data
+Kaggle dataset: https://www.kaggle.com/datasets/claytoncamera/us-fiber-expansion-data
 
 ## Questions and answers
 
