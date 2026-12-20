@@ -51,6 +51,7 @@ Ascent Vision publishes no testimonials, prices, pay figures or result figures i
 - [MDU & Multifamily Fiber Field Sales | Ascent Vision](https://ascentvision.org/providers/mdu-fiber-sales/): Outsourced door-to-door fiber sales for apartments and multifamily communities after access is secured, with property-friendly outreach and completed installs.
 - [Fiber Pre-Sale Field Campaigns | Ascent Vision](https://ascentvision.org/providers/fiber-pre-sales/): Pre-sale field campaigns that line up verified sign-ups before fiber goes live, so day-one take-rate starts with a committed install queue.
 - [Fiber Field Sales Compliance and QA | Ascent Vision](https://ascentvision.org/providers/compliance-and-qa/): Field sales compliance and QA for fiber providers: identified reps, assigned territory, documented consent, verified orders and weekly reporting.
+- [BEAD Subscriber Ramp Field Sales | Ascent Vision](https://ascentvision.org/providers/bead-subscriber-ramp/): Field sales that line up residential sign-ups as BEAD build phases release, then keep covering newly live passings until orders become installed homes.
 
 ## Company
 
