@@ -252,6 +252,8 @@ p { margin: 0 0 1em; }
 .study tbody th[scope="colgroup"] { padding-top: 18px; font-weight: 750; }
 .study caption { caption-side: bottom; text-align: left; padding-top: 8px; }
 .study tr.hq-county th, .study tr.hq-county td { background: #e7eef8; font-weight: 650; }
+.table-wrap.ramp-table table { min-width: 640px; }
+.table-wrap.ramp-table thead th { white-space: nowrap; overflow-wrap: normal; }
 .table-wrap.compare table { min-width: 0; }
 .table-wrap.compare tbody th { white-space: normal; }
 .table-wrap.compare td, .table-wrap.compare th { overflow-wrap: anywhere; }
