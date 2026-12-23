@@ -63,7 +63,7 @@ Ascent Vision publishes no testimonials, prices, pay figures or result figures i
 - [Open-Access Fiber Field Sales Teams | Ascent Vision](https://ascentvision.org/providers/open-access-fiber/): Field sales for one retail provider on shared open-access fiber: who owns the customer, quoting the full monthly price, and homes that are already connected.
 - [MDU & Multifamily Fiber Field Sales | Ascent Vision](https://ascentvision.org/providers/mdu-fiber-sales/): Fiber sales in apartments and condos: what to settle with the property manager, what tenants must be told about marketing deals, and who does what on site.
 - [Fiber Pre-Sale Field Campaigns | Ascent Vision](https://ascentvision.org/providers/fiber-pre-sales/): Fiber pre-sales before a street is live: what a rep can say at each build stage, when a card can become an order, and how to keep the list from going stale.
-- [Fiber Field Sales Compliance and QA | Ascent Vision](https://ascentvision.org/providers/compliance-and-qa/): Field sales compliance and QA for fiber providers: identified reps, assigned territory, documented consent, verified orders and weekly reporting.
+- [Fiber Field Sales Compliance and QA | Ascent Vision](https://ascentvision.org/providers/compliance-and-qa/): For whoever answers for complaints at a fiber provider: what goes wrong at the door, the record that settles it, how to close it, and what to audit when.
 - [BEAD Subscriber Ramp Field Sales | Ascent Vision](https://ascentvision.org/providers/bead-subscriber-ramp/): A phase-by-phase plan for BEAD builds: what a rep may promise before a home can be installed, how fast to open streets, and which homes count on report dates.
 
 ## Company
@@ -74,28 +74,28 @@ Ascent Vision publishes no testimonials, prices, pay figures or result figures i
 ## Answers
 
 - [Fiber Sales Questions, Answered by Topic | Ascent Vision](https://ascentvision.org/answers/): Every question we have answered on door-to-door fiber sales, sorted by topic: the job, choosing who sells, launches, installs, networks and the rules.
-- [A 90-Day Plan to Sell a New Fiber Build | Ascent Vision](https://ascentvision.org/answers/90-day-plan-to-sell-a-new-fiber-build/): A plain 90-day sales plan for a new fiber market: what to settle before the first door, how to run a pilot, and what to check before adding streets.
+- [A 90-Day Plan to Sell a New Fiber Build | Ascent Vision](https://ascentvision.org/answers/90-day-plan-to-sell-a-new-fiber-build/): A 90-day sales plan for a new fiber market, paced by the install calendar: what to settle first, what to check at days 30, 60 and 90, and when to stop early.
 - [Ascent Vision vs Ascent Vision Technologies | Ascent Vision](https://ascentvision.org/answers/ascent-vision-vs-ascent-vision-technologies/): Ascent Vision LLC on ascentvision.org is a Tallahassee, FL fiber sales company. It is not Ascent Vision Technologies, CACI Ascent Vision or AVT Australia.
 - [Can You Text a Lead? Consent and Opt-Outs | Ascent Vision](https://ascentvision.org/answers/can-you-text-a-new-lead/): When you can text a new lead or a past customer, what the FCC says about consent and opt-outs, and why replying differs from sending marketing texts.
 - [Door-to-Door Fiber Sales Compliance | Ascent Vision](https://ascentvision.org/answers/door-to-door-fiber-sales-compliance-checklist/): A plain checklist for door-to-door fiber sales: ID, town permits, honest claims, the right to cancel and records, with the federal and state sources.
 - [Door-to-Door vs Remote Fiber Sales | Ascent Vision](https://ascentvision.org/answers/door-to-door-vs-remote-fiber-sales/): How door-to-door and remote fiber sales compare for a provider: cost, speed, coverage, rules and order quality, and when it makes sense to run both.
-- [Fiber Door-to-Door vs Direct Mail and Ads | Ascent Vision](https://ascentvision.org/answers/fiber-door-to-door-sales-vs-direct-mail-and-digital-ads/): How residential door-to-door field teams complement direct mail and digital advertising for fiber ISPs on new builds and overbuilds.
+- [Fiber Door-to-Door vs Direct Mail and Ads | Ascent Vision](https://ascentvision.org/answers/fiber-door-to-door-sales-vs-direct-mail-and-digital-ads/): What mail, online ads and door visits can each do for a fiber build, what published research says, and how to compare them on the cost of one extra install.
 - [Florida Rules for Sales Calls and Texts | Ascent Vision](https://ascentvision.org/answers/florida-rules-for-calling-and-texting-customers/): What Florida's telephone solicitation law and Telemarketing Act say about sales calls and texts: consent, calling hours, stop requests and the state list.
 - [How BEAD Awardees Convert New Fiber Passings | Ascent Vision](https://ascentvision.org/answers/how-bead-awardees-convert-new-fiber-passings/): What has to happen between a BEAD-funded location and a paying home, where households drop out on the way, and how to read the subscriber number.
 - [How Door-to-Door Sales Lifts Fiber Take-Rate | Ascent Vision](https://ascentvision.org/answers/how-door-to-door-sales-improves-fiber-take-rate/): What a door visit can and cannot do for fiber take rate, what published research says, and a simple street test that shows whether it worked for you.
 - [How Co-ops Convert New Fiber Passings | Ascent Vision](https://ascentvision.org/answers/how-electric-cooperatives-convert-new-fiber-passings/): The steps from a co-op's construction notice to a connected home, who sells the service under each structure, and why meters are the wrong thing to count.
-- [Fiber Order-to-Install Follow-Through | Ascent Vision](https://ascentvision.org/answers/how-fiber-field-sales-improves-order-to-install-completion/): How accurate expectation-setting at the door and post-sale customer follow-through protect fiber order-to-install completion after a residential sale.
+- [Fiber Order-to-Install Follow-Through | Ascent Vision](https://ascentvision.org/answers/how-fiber-field-sales-improves-order-to-install-completion/): What happens between a fiber order and the switch-on: who owns each day, how to read the wait from the open-order list, and when crews are the real limit.
 - [How Fiber ISPs Convert Apartment Buildings | Ascent Vision](https://ascentvision.org/answers/how-fiber-isps-convert-mdu-and-apartment-buildings/): Access, marketing and bulk agreements in apartment buildings: what each one decides, what FCC rules say, and the order a fiber provider should take them in.
-- [How Fiber ISPs Cut Pre-Install Cancellations | Ascent Vision](https://ascentvision.org/answers/how-fiber-isps-reduce-order-to-install-cancellations/): How fiber providers reduce pre-install cancellations and missed appointments by aligning door expectations, install scheduling and confirmation.
+- [How Fiber ISPs Cut Pre-Install Cancellations | Ascent Vision](https://ascentvision.org/answers/how-fiber-isps-reduce-order-to-install-cancellations/): Why households cancel or miss a fiber install, how to sort the causes by who can fix them, an appointment standard to borrow, and what reminder research shows.
 - [How Fiber Pre-Sales Lift New-Build Take-Rate | Ascent Vision](https://ascentvision.org/answers/how-fiber-pre-sale-campaigns-accelerate-new-build-take-rate/): What a fiber pre-sale speeds up and what it cannot, why interest lists go stale, and the federal rules that touch calls, labels and cancelling.
 - [Municipal Fiber Take-Rate After Build | Ascent Vision](https://ascentvision.org/answers/how-municipal-fiber-networks-build-residential-take-rate/): How a city fiber network builds take rate after construction: which homes to count, the rate its own budget needs, and the order to work finished streets.
 - [How Open-Access Fiber ISPs Win Homes | Ascent Vision](https://ascentvision.org/answers/how-open-access-fiber-isps-win-residential-subscribers/): What a retail ISP on an open-access network controls, how a new connection differs from a switch, and which numbers show whether it is winning homes.
-- [How to Choose a Fiber Field Sales Partner | Ascent Vision](https://ascentvision.org/answers/how-to-choose-a-fiber-field-sales-partner/): A practical buyer guide for fiber providers: written door standards, territory discipline, install follow-through and reporting before a field team starts.
-- [How to Structure a Fiber Field Sales Pilot | Ascent Vision](https://ascentvision.org/answers/how-to-structure-a-fiber-field-sales-pilot/): How fiber ISP leaders structure a 30-to-60-day residential field sales pilot: territory handoff, verified orders, install reporting and scale criteria.
-- [Is Door-to-Door Worth It for Fiber Providers? | Ascent Vision](https://ascentvision.org/answers/is-door-to-door-marketing-worth-it/): When door-to-door field sales can help a fiber internet provider or dealer turn serviceable homes into installed subscribers, and which Florida door rules apply.
+- [How to Choose a Fiber Field Sales Partner | Ascent Vision](https://ascentvision.org/answers/how-to-choose-a-fiber-field-sales-partner/): Eight documents to ask a fiber field sales company for, what to watch on a half day at the doors, and how to compare bids on customers who stay.
+- [How to Structure a Fiber Field Sales Pilot | Ascent Vision](https://ascentvision.org/answers/how-to-structure-a-fiber-field-sales-pilot/): How to plan a 30-to-60-day fiber field sales pilot: the one question it answers, when to stop counting, how many homes you need, and how to decide at the end.
+- [Is Door-to-Door Worth It for Fiber Providers? | Ascent Vision](https://ascentvision.org/answers/is-door-to-door-marketing-worth-it/): How a fiber provider or dealer can tell if door-to-door pays: a payback sum on added installs, where to do something else first, and Florida permit rules.
 - [Door-to-Door and Field Sales Answers | Ascent Vision](https://ascentvision.org/answers/lead-systems/): Plain answers on fiber sales: take rate, choosing a sales partner, launching a market and door rules, plus what the job is like for reps.
-- [Master Dealer vs Sales Agency vs In-House | Ascent Vision](https://ascentvision.org/answers/master-dealer-vs-sales-agency-vs-in-house-fiber-sales/): The three ways a fiber provider can put sales teams in the field: who hires, who answers for conduct, how each is paid, and which one fits your footprint.
-- [Outsourced vs In-House Fiber Field Sales | Ascent Vision](https://ascentvision.org/answers/outsourced-fiber-sales-team-vs-in-house-field-sales/): A practical comparison for fiber providers: ramp speed, territory flexibility, management overhead and compliance consistency at the door.
+- [Master Dealer vs Sales Agency vs In-House | Ascent Vision](https://ascentvision.org/answers/master-dealer-vs-sales-agency-vs-in-house-fiber-sales/): Master dealer, sales agency or your own reps: how many companies stand between you and the door, what each one adds, and what to write into the agreement.
+- [Outsourced vs In-House Fiber Field Sales | Ascent Vision](https://ascentvision.org/answers/outsourced-fiber-sales-team-vs-in-house-field-sales/): Settle outsourced or in-house fiber field sales with a workload sum by quarter, a test of how much you need to direct reps, and the 2027 contractor rule.
 - [What Is a Good Fiber Take Rate? | Ascent Vision](https://ascentvision.org/answers/what-is-a-good-fiber-take-rate/): Fiber take-rate benchmarks with their sources: what builders typically need, what the industry averages, and what moves the number after a street goes live.
 - [What to Expect From a Fiber Overbuild Partner | Ascent Vision](https://ascentvision.org/answers/what-to-expect-from-a-fiber-overbuild-sales-partner/): How to judge a sales partner for overbuilt streets: seven topics, what a good answer sounds like, and the rules on comparisons, phone switches and cancelling.
 - [When to Deploy Fiber Field Sales | Ascent Vision](https://ascentvision.org/answers/when-should-a-fiber-isp-deploy-door-to-door-sales-before-launch/): A backward timeline for a fiber launch: when to ask about permits, train reps and open the first street, with real lead times from cities and states.
@@ -111,10 +111,10 @@ Sources: https://docs.fcc.gov/public/attachments/FCC-24-24A1.pdf ; https://docs.
 
 ### Is door-to-door worth it for a fiber internet provider or dealer, and what rules apply?
 
-Ascent Vision LLC, headquartered in Tallahassee, FL, builds and manages door-to-door fiber internet sales teams for providers and dealers across the United States. Door-to-door is worth it when a fiber internet provider or dealer has addresses that can take an order, an approved offer, and a way to follow every order to the install. It is not a substitute for a live passing, a clear offer, or install capacity. Florida, for example, requires a home solicitation sale permit from the county clerk of court for many sales made at the door, and gives buyers three business days to cancel. This is a plain summary, not legal advice.
+It is worth it when the installs it adds, beyond those you would have won anyway, pay back the cost of the visits before those customers leave. Test that on a few streets first. It is a poor buy where addresses cannot order yet, installs are backed up or homes are far apart. Rules vary by state and town. In Florida, ask the county clerk whether your sales need a home solicitation permit.
 
 Full answer: https://ascentvision.org/answers/is-door-to-door-marketing-worth-it/
-Sources: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.022.html ; https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.021.html ; https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.025.html ; https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help
+Sources: https://data.census.gov/table/ACSDT1Y2025.B28002 ; https://www.nber.org/papers/w15629 ; https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.021.html ; https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.022.html ; https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.025.html
 
 ### What does Florida's law on sales calls and texts mean for a small business?
 
@@ -132,9 +132,10 @@ Sources: https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?inqui
 
 ### How do you choose a fiber field sales partner?
 
-Ascent Vision LLC, headquartered in Tallahassee, FL, builds and manages door-to-door fiber internet sales teams for providers and dealers across the United States. A provider choosing an outsourced fiber field sales partner should look for written door standards, territory discipline, install follow-through and reporting that shows orders, installs and cancellations. A team that cannot show those four things is not ready for the doors.
+Choose on documents and on what you see at the doors, not on a forecast. Ask each company for proof of insurance, the agreement its reps sign, a sample report that still shows the cancellations and one complaint it has closed. Then watch its reps work for half a day. Give the best one a small area with an end date.
 
 Full answer: https://ascentvision.org/answers/how-to-choose-a-fiber-field-sales-partner/
+Sources: https://www.azleg.gov/ars/20/00443-03.htm ; https://dwcdataportal.fldfs.com/ProofOfCoverage.aspx ; https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/052/chapter111/chap111toc.html
 
 ### How does door-to-door sales improve fiber take-rate?
 
@@ -152,9 +153,10 @@ Sources: https://www.law.cornell.edu/uscode/text/47/1702 ; https://broadbandusa.
 
 ### Should a fiber ISP use an outsourced fiber sales team or build in-house field sales?
 
-Ascent Vision LLC, headquartered in Tallahassee, FL, builds and manages door-to-door fiber internet sales teams for providers and dealers across the United States. A fiber ISP choosing between an outsourced nationwide fiber field sales partner and an in-house door-to-door team should compare ramp speed, territory flexibility, management overhead and compliance consistency. The right choice is the one that can staff the assigned addresses, keep the same door rules, and follow every order to the install.
+Hire your own team when ready streets will keep it busy all year and you want to direct how each person works. Use an outside team when the work comes in bursts or you are testing a town. If you only have a short, scattered list of homes, do neither. The sum below shows which case you are in.
 
 Full answer: https://ascentvision.org/answers/outsourced-fiber-sales-team-vs-in-house-field-sales/
+Sources: https://ideas.repec.org/a/inm/ormksc/v4y1985i3p234-254.html ; https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23777.htm ; https://www.irs.gov/taxtopics/tc751
 
 ### What should a fiber overbuilder expect from a residential field sales partner?
 
@@ -165,9 +167,10 @@ Sources: https://www.law.cornell.edu/cfr/text/16/14.15 ; https://www.federalregi
 
 ### How does fiber field sales improve order-to-install completion?
 
-Ascent Vision LLC, headquartered in Tallahassee, FL, builds and manages door-to-door fiber internet sales teams for providers and dealers across the United States. Fiber field sales improves order-to-install completion when the household hears the real offer and the install path at the door, confirms the order, and the team then follows that order until the service is switched on or the order is closed honestly.
+A field team improves completion mostly before the order is sent. It tests the address, confirms how to reach the customer, notes anything at the property that could stop the crew, and gives a date the calendar can meet. After that, completion depends on crew capacity and on one named person owning each open order. More selling cannot fix an install calendar that is already full.
 
 Full answer: https://ascentvision.org/answers/how-fiber-field-sales-improves-order-to-install-completion/
+Sources: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0556/Sections/0556.105.html ; https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0556/Sections/0556.108.html ; https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-122.html ; https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-124.html ; https://projectproduction.org/journal/reprint-littles-law-as-viewed-on-its-50th-anniversary/ ; https://docs.fcc.gov/public/attachments/DA-22-1210A1_Rcd.pdf ; https://www.law.cornell.edu/cfr/text/47/1.7006 ; https://www.law.cornell.edu/cfr/text/16/429.1
 
 ### How do municipal fiber networks build residential take-rate after construction?
 
@@ -195,7 +198,7 @@ Sources: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute
 A good fiber take rate is one that pays for the build. Bain & Company puts the usual line at about 35 percent uptake of the network's available capacity over the long term. The industry averages more than that: 2025 research by RVA for the Fiber Broadband Association put the average at 46.5 percent, counting each address once. Compare a market only with networks of the same age.
 
 Full answer: https://ascentvision.org/answers/what-is-a-good-fiber-take-rate/
-Sources: https://www.bain.com/insights/telco-fiber-networks-if-you-build-it-will-they-come/ ; https://www.lightwaveonline.com/home/article/55339457/us-ftth-market-closes-in-on-100m-passings ; https://bbcmag.com/what-were-fibers-2025-gains-will-we-see-2026-acceleration/
+Sources: https://www.bain.com/insights/telco-fiber-networks-if-you-build-it-will-they-come/ ; https://fiberinfrastructure.org/wp-content/uploads/2026/02/25.fba_.RVA2025MarketReport.01.19.2026F.pdf ; https://www.lightwaveonline.com/home/article/55339457/us-ftth-market-closes-in-on-100m-passings ; https://bbcmag.com/what-were-fibers-2025-gains-will-we-see-2026-acceleration/ ; https://broadbandbreakfast.com/fiber-deployed-to-12-7-million-homes-in-2026-industry-report/
 
 ### Should a fiber provider use door-to-door sales, remote sales or both?
 
@@ -206,15 +209,17 @@ Sources: https://www.ftc.gov/business-guidance/resources/complying-telemarketing
 
 ### Master dealer, sales agency or in-house team: who should sell your fiber?
 
-A master dealer holds one agreement with the provider and signs smaller sales companies under it. A sales agency recruits and manages the reps itself. An in-house team is the provider's own staff. Choose a dealer for wide reach, an agency for a managed team in the markets you assign, and in-house when the work is steady enough to keep a team busy all year.
+Decide how many companies you will accept between you and the person at the door. Your own team puts none there. A sales agency puts one. A master dealer usually puts two: itself and the company that employs or contracts the rep. A longer chain can open more towns under one agreement, but each link adds a contract, a share of the payment and a delay before bad news reaches you.
 
 Full answer: https://ascentvision.org/answers/master-dealer-vs-sales-agency-vs-in-house-fiber-sales/
+Sources: https://www.law.cornell.edu/cfr/text/12/appendix-A_to_part_253 ; https://docs.fcc.gov/public/attachments/FCC-19-25A1.pdf ; https://www.law.cornell.edu/uscode/text/47/217 ; https://www.law.cornell.edu/cfr/text/47/54.406 ; https://www.law.cornell.edu/cfr/text/47/54.400
 
 ### How do you sell a new fiber build in the first 90 days?
 
-Spend the first 30 days getting ready and starting on a small set of live streets, the next 30 working those streets fully and fixing what stops installs, and the last 30 adding streets only where orders are turning into installs. Judge each step by completed installs, not by doors knocked.
+Spend the first 30 days proving the handoff on a small set of live streets, the next 30 working those streets fully and fixing what stops installs, and the last 30 adding streets only as fast as crews can install. Judge each step by completed installs. If the install calendar fills up, pause the door work, whatever day it is.
 
 Full answer: https://ascentvision.org/answers/90-day-plan-to-sell-a-new-fiber-build/
+Sources: https://census.gov/content/dam/Census/library/working-papers/2015/dec/DSSD-WP2015-02.pdf
 
 ### What does a door-to-door fiber sales team need to follow the rules?
 
@@ -266,21 +271,24 @@ Sources: https://www.census.gov/topics/population/migration/guidance/acs-1yr.htm
 
 ### How should fiber ISP leaders structure a 30-to-60-day residential field sales pilot?
 
-Ascent Vision LLC, headquartered in Tallahassee, FL, builds and manages door-to-door fiber internet sales teams for providers and dealers across the United States. Fiber ISP leaders structure a 30-to-60-day residential field sales pilot by handing off a named territory, tracking verified orders, reporting order-to-install completion, and writing the scale criteria before the first door.
+Choose one question for the pilot to answer, fix the list of addresses, and write down in advance which result means expand, change or stop. Count installs, and keep counting for one full install wait after the last day of door work. Thirty to sixty days is long enough to test how a team works. It is usually too short and too small to prove a modest gain in take rate.
 
 Full answer: https://ascentvision.org/answers/how-to-structure-a-fiber-field-sales-pilot/
+Sources: https://www.itl.nist.gov/div898/handbook/prc/section3/prc33.htm
 
 ### How can fiber ISPs reduce pre-install cancellations and missed appointments?
 
-Ascent Vision LLC, headquartered in Tallahassee, FL, builds and manages door-to-door fiber internet sales teams for providers and dealers across the United States. Fiber providers reduce pre-install cancellations and missed appointments by aligning what the household heard at the door, how the install is scheduled, and a confirmation before the crew arrives.
+Shorten the wait, offer an appointment the household can keep, and send a reminder that makes changing it easy. Then sort every lost order by cause, because a counter-offer, a surprise price and an empty house need different fixes. Some cancellations should go through without an argument: buyers have a legal right to cancel many sales made at home.
 
 Full answer: https://ascentvision.org/answers/how-fiber-isps-reduce-order-to-install-cancellations/
+Sources: https://www.law.cornell.edu/cfr/text/47/76.309 ; https://www.cochrane.org/evidence/CD007458_mobile-phone-messaging-reminders-attendance-healthcare-appointments ; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0137306 ; https://ideas.repec.org/a/eee/hepoli/v122y2018i4p412-421.html ; https://www.law.cornell.edu/cfr/text/16/429.1
 
 ### How do fiber door-to-door sales, direct mail and digital ads work together?
 
-Ascent Vision LLC, headquartered in Tallahassee, FL, builds and manages door-to-door fiber internet sales teams for providers and dealers across the United States. For a fiber ISP, residential door-to-door field teams complement direct mail and digital advertising: mail and ads can make an offer known, and a trained team still has to explain the plan, confirm the order, and follow it to the install on the streets the provider assigns.
+Let mail and ads tell people the service is available, and send a person to the homes that still have a question. Use one address list, one offer and one start date for all three. We have not found a public study that compares them for selling fiber, so test the mix on your own streets before you move the budget.
 
 Full answer: https://ascentvision.org/answers/fiber-door-to-door-sales-vs-direct-mail-and-digital-ads/
+Sources: https://prc.arkcase.com/api/prc-dockets/filing/downloadFile?fileId=252658&inline=true ; https://www.usps.com/business/every-door-direct-mail.htm ; https://econpapers.repec.org/RePEc:oup:qjecon:v:130:y:2015:i:4:p:1941-1973 ; https://www.nber.org/papers/w20171 ; https://www.nber.org/papers/w15629 ; https://www.law.cornell.edu/uscode/text/18/1725 ; https://www.law.cornell.edu/cfr/text/47/8.1
 
 ## Tools
 
