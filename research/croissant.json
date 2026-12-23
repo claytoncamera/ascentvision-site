@@ -21,7 +21,7 @@
   "@type": "sc:Dataset",
   "conformsTo": "http://mlcommons.org/croissant/1.0",
   "name": "us-fiber-expansion-data",
-  "description": "Fiber broadband availability for the United States by state (national row plus the 50 states and the District of Columbia) and for Florida by county (state row plus 67 counties), compiled by Ascent Vision LLC from FCC Broadband Data Collection filings as of June 30, 2026, with a comparison to December 31, 2025 in the state dataset, and NTIA BEAD program allocations and locations.",
+  "description": "Fiber broadband availability for the United States by state (national row plus the 50 states and the District of Columbia) and for Florida by county (state row plus 67 counties), compiled by Ascent Vision LLC from FCC Broadband Data Collection filings as of June 30, 2026, with a comparison to December 31, 2025 in the state dataset, and NTIA BEAD program allocations and locations. A separate North Carolina county CSV is published at https://ascentvision.org/research/us-fiber-expansion-2026/north-carolina-fiber-by-county-2026.csv; that file is not part of the v2026.12.2 Zenodo deposit.",
   "url": "https://ascentvision.org/research/us-fiber-expansion-2026/",
   "identifier": "https://doi.org/10.5281/zenodo.25432129",
   "sameAs": [
@@ -46,7 +46,8 @@
     "BEAD",
     "United States",
     "Florida",
-    "open data"
+    "open data",
+    "North Carolina"
   ],
   "citeAs": "Ascent Vision LLC (2026). U.S. Fiber Broadband Expansion & State Coverage Datasets (v2026.12.2). Zenodo. https://doi.org/10.5281/zenodo.25432129",
   "distribution": [
@@ -65,6 +66,15 @@
       "contentUrl": "https://github.com/claytoncamera/us-fiber-expansion-data/raw/main/data/florida-fiber-expansion-2026.csv",
       "encodingFormat": "text/csv",
       "sha256": "b0ce6fcc2241c3e8123dff11e2c0cdf9231c5730dfe98c61adc1cca0104eef4f"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "north-carolina-fiber-by-county-2026.csv",
+      "name": "north-carolina-fiber-by-county-2026.csv",
+      "description": "North Carolina fiber availability by county, read from the FCC National Broadband Map for the filings as of December 31, 2025 and June 30, 2026. This live CSV is separate from the v2026.12.2 Zenodo deposit, which holds the US state and Florida county files.",
+      "contentUrl": "https://ascentvision.org/research/us-fiber-expansion-2026/north-carolina-fiber-by-county-2026.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "bb29891a3396080e348e0098b34e5daa90b9101c31ff4e441e2871478540ec00"
     }
   ],
   "recordSet": [
@@ -704,6 +714,269 @@
           "source": {
             "fileObject": {
               "@id": "data/florida-fiber-expansion-2026.csv"
+            },
+            "extract": {
+              "column": "notes"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "nc_fiber_by_county",
+      "name": "north-carolina-fiber-by-county-2026",
+      "description": "All 100 North Carolina counties. This record set describes the live county CSV, which is separate from the v2026.12.2 Zenodo deposit.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "nc_fiber_by_county/geography_type",
+          "name": "geography_type",
+          "description": "Geography level of the row (County).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "north-carolina-fiber-by-county-2026.csv"
+            },
+            "extract": {
+              "column": "geography_type"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "nc_fiber_by_county/geography_id",
+          "name": "geography_id",
+          "description": "Five-digit county FIPS code. Stored as text to keep leading zeros.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "north-carolina-fiber-by-county-2026.csv"
+            },
+            "extract": {
+              "column": "geography_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "nc_fiber_by_county/geography_name",
+          "name": "geography_name",
+          "description": "County name, including the state abbreviation.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "north-carolina-fiber-by-county-2026.csv"
+            },
+            "extract": {
+              "column": "geography_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "nc_fiber_by_county/residential_units_prior",
+          "name": "residential_units_prior",
+          "description": "Residential units, FCC BDC, prior vintage (December 31, 2025).",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "north-carolina-fiber-by-county-2026.csv"
+            },
+            "extract": {
+              "column": "residential_units_prior"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "nc_fiber_by_county/homes_share_prior",
+          "name": "homes_share_prior",
+          "description": "Share (0-1) of residential units with fiber at 100/20 Mbps, prior vintage.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "north-carolina-fiber-by-county-2026.csv"
+            },
+            "extract": {
+              "column": "homes_share_prior"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "nc_fiber_by_county/business_share_prior",
+          "name": "business_share_prior",
+          "description": "Share (0-1) of business units with fiber at 100/20 Mbps, prior vintage.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "north-carolina-fiber-by-county-2026.csv"
+            },
+            "extract": {
+              "column": "business_share_prior"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "nc_fiber_by_county/residential_units",
+          "name": "residential_units",
+          "description": "Residential Broadband Serviceable Locations (units), FCC BDC, current vintage.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "north-carolina-fiber-by-county-2026.csv"
+            },
+            "extract": {
+              "column": "residential_units"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "nc_fiber_by_county/homes_share",
+          "name": "homes_share",
+          "description": "Share (0-1) of residential units with fiber at 100/20 Mbps, current vintage.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "north-carolina-fiber-by-county-2026.csv"
+            },
+            "extract": {
+              "column": "homes_share"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "nc_fiber_by_county/business_share",
+          "name": "business_share",
+          "description": "Share (0-1) of business units with fiber at 100/20 Mbps, current vintage.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "north-carolina-fiber-by-county-2026.csv"
+            },
+            "extract": {
+              "column": "business_share"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "nc_fiber_by_county/homes_pp_change",
+          "name": "homes_pp_change",
+          "description": "Percentage-point change in homes_share from December 31, 2025 to June 30, 2026.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "north-carolina-fiber-by-county-2026.csv"
+            },
+            "extract": {
+              "column": "homes_pp_change"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "nc_fiber_by_county/business_pp_change",
+          "name": "business_pp_change",
+          "description": "Percentage-point change in business_share from December 31, 2025 to June 30, 2026.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "north-carolina-fiber-by-county-2026.csv"
+            },
+            "extract": {
+              "column": "business_pp_change"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "nc_fiber_by_county/home_listings_absent",
+          "name": "home_listings_absent",
+          "description": "true where one provider listed homes in the prior filing and lists no homes in the current filing.",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "north-carolina-fiber-by-county-2026.csv"
+            },
+            "extract": {
+              "column": "home_listings_absent"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "nc_fiber_by_county/fcc_prior_vintage",
+          "name": "fcc_prior_vintage",
+          "description": "Availability date of the prior FCC BDC vintage.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "north-carolina-fiber-by-county-2026.csv"
+            },
+            "extract": {
+              "column": "fcc_prior_vintage"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "nc_fiber_by_county/fcc_vintage",
+          "name": "fcc_vintage",
+          "description": "Availability date of the current FCC BDC vintage.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "north-carolina-fiber-by-county-2026.csv"
+            },
+            "extract": {
+              "column": "fcc_vintage"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "nc_fiber_by_county/read_on",
+          "name": "read_on",
+          "description": "Date the county figures were read on the FCC National Broadband Map.",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "north-carolina-fiber-by-county-2026.csv"
+            },
+            "extract": {
+              "column": "read_on"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "nc_fiber_by_county/source",
+          "name": "source",
+          "description": "FCC National Broadband Map area-summary page used for the county read.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "north-carolina-fiber-by-county-2026.csv"
+            },
+            "extract": {
+              "column": "source"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "nc_fiber_by_county/notes",
+          "name": "notes",
+          "description": "Source, vintage, and notes for the row.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "north-carolina-fiber-by-county-2026.csv"
             },
             "extract": {
               "column": "notes"
