@@ -97,3 +97,4 @@ Disallow: /apply/thanks/
 Disallow: /partner-with-us/thanks/
 
 Sitemap: https://ascentvision.org/sitemap.xml
+Sitemap: https://ascentvision.org/sitemap-retired.xml
