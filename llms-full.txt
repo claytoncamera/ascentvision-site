@@ -41,10 +41,10 @@ Ascent Vision publishes no testimonials, prices, pay figures or result figures i
 - [Tallahassee HQ: Nationwide Fiber Sales Teams](https://ascentvision.org/tallahassee/): Ascent Vision LLC is headquartered in Tallahassee, FL. Nationwide Fiber Sales Teams for fiber internet providers and dealers across the United States.
 - [US Fiber Availability by State, June 2026 | Ascent Vision](https://ascentvision.org/research/us-fiber-expansion-2026/): FCC filings as of June 30, 2026: residential fiber availability in all 50 states and DC, with NTIA BEAD allocations. Download the state CSV.
 - [Florida Fiber by County, June 2026 | Ascent Vision](https://ascentvision.org/research/florida-fiber-expansion-2026/): FCC filings as of June 30, 2026: residential fiber availability in Florida and Leon County, with BEAD location counts. Download the county CSV.
-- [Field Sales Partner Readiness Scorecard | Ascent Vision](https://ascentvision.org/tools/field-sales-partner-readiness/): Eight questions for fiber internet providers and regional operators: footprint, installs, territories, offer, handoff, brand standards, reporting and timeline.
-- [Fiber Take-Rate Planner for Internet Providers | Ascent Vision](https://ascentvision.org/tools/fiber-take-rate-planner/): Enter serviceable homes passed, installed subscribers and a target take-rate to see current take-rate, unconnected homes and additional installs needed.
-- [New-Market Fiber Launch Checklist for Providers | Ascent Vision](https://ascentvision.org/tools/new-market-launch-checklist/): A launch checklist for fiber providers: serviceable addresses, install capacity, offer clarity, door standards, reporting cadence and community notice.
-- [Fiber Passings & Subscriber Ramp Planner | Ascent Vision](https://ascentvision.org/tools/bead-subscriber-ramp-estimator/): Enter passings released, door-knocking coverage, conversation-to-order rate and order-to-install rate to project a monthly subscriber ramp.
+- [Field Sales Partner Readiness Scorecard | Ascent Vision](https://ascentvision.org/tools/field-sales-partner-readiness/): Score a fiber market on eight questions, each with a written description of every level. Five can stop a launch whatever the total. See what to close first.
+- [Fiber Take-Rate Planner for Internet Providers | Ascent Vision](https://ascentvision.org/tools/fiber-take-rate-planner/): Work back from a target take rate to the installs, orders, conversations and home visits it needs, and see when too few unconnected homes are left.
+- [New-Market Fiber Launch Checklist for Providers | Ascent Vision](https://ascentvision.org/tools/new-market-launch-checklist/): A working launch list for fiber providers: 17 items in order, from permits and live addresses to the first weekly report, each with an owner and proof.
+- [Fiber Passings & Subscriber Ramp Planner | Ascent Vision](https://ascentvision.org/tools/bead-subscriber-ramp-estimator/): Plan a fiber build phase month by month: homes visited, conversations, orders, installs, orders waiting for a crew and active subscribers.
 - [About Ascent Vision: Nationwide Fiber Sales Teams](https://ascentvision.org/about/): Clayton Camera and Grayson Sorrentino co-founded Ascent Vision LLC, a nationwide fiber internet sales company based in Tallahassee, Florida.
 - [Fiber Sales FAQ for Reps and Providers | Ascent Vision](https://ascentvision.org/faq/): Answers for fiber sales reps and internet providers: how to apply, what training covers, how teams work, and who runs Ascent Vision LLC.
 
@@ -294,27 +294,29 @@ Sources: https://prc.arkcase.com/api/prc-dockets/filing/downloadFile?fileId=2526
 
 ### Field sales partner readiness scorecard
 
-This scorecard helps a fiber internet provider or regional service operator decide whether a market is ready for an outsourced field sales partner. Answer eight questions on footprint, installs, territories, offer, handoff, brand standards, reporting and timeline. The page returns a readiness tier, a score and the launch gaps to close first. Answers stay in the browser and are not stored or sent.
+Score one market on eight questions before you talk to a field sales partner. Every level is described, so two people at the same provider should pick the same answer. Five of the questions can stop a launch on their own, whatever the total says. You get the open items in order, each with an owner. The scorecard cannot tell you whether people will buy. Nothing you choose is stored or sent.
 
 Tool: https://ascentvision.org/tools/field-sales-partner-readiness/
 
 ### Fiber take-rate planner
 
-This planner uses only the numbers a fiber internet provider or dealer types: serviceable homes passed, current installed subscribers, a target take-rate percentage, and the deployment type. It returns the current take-rate, the unconnected serviceable homes, and the additional installs needed to reach the target. It is arithmetic on those inputs, not a forecast, and the numbers stay in the browser.
+Enter your homes passed, your subscribers and the take rate you want. The planner works back to the installs, orders, conversations and home visits that rate would take, and says so when there are too few unconnected homes left to reach it. It assumes every new subscriber comes from a visit, so allow for your other sales channels first.
 
 Tool: https://ascentvision.org/tools/fiber-take-rate-planner/
+Sources: https://www.law.cornell.edu/cfr/text/47/1.7001 ; https://www.law.cornell.edu/cfr/text/47/1.7004 ; https://docs.fcc.gov/public/attachments/DA-22-705A1.pdf ; https://www.itu.int/dms_pub/itu-d/opb/ind/D-IND-HCADTI-2026-PDF-E.pdf
 
 ### New-market fiber launch checklist
 
-This checklist helps a fiber internet provider or dealer see whether a new market is ready for a field sales launch. Mark the serviceable address list, install capacity, offer clarity, door standards, reporting cadence and community notice. The page counts what is done and can copy a summary. Answers stay in the browser and are not stored or sent.
+A working list for opening a fiber market to door-to-door sales: 17 items in the order they fall due, each with an owner and the proof that it is done. It shows whether anything due before the first knock is still open, and makes a summary grouped by owner. It cannot see your permits or your crew calendar, so tick only what you can prove. Nothing you tick is stored or sent.
 
 Tool: https://ascentvision.org/tools/new-market-launch-checklist/
 
 ### Fiber passings and subscriber ramp planner
 
-This planner uses only the numbers a fiber provider types: passings released in a build phase, the share of those passings a field team can cover each month, the conversation-to-order rate, the order-to-install completion rate, and a planning horizon in months. It returns month-1 conversations, orders and new active subscribers, the months needed to cover the released passings, and the projected active-subscriber ramp. It is arithmetic on those inputs, not a forecast, and the numbers stay in the browser.
+Enter the homes a build phase has released, how fast your team can visit them, your own answer and order rates, and how many installs your crews can finish in a month. You get a month-by-month table that shows when orders outrun the crews and how many subscribers are active at the end. Each home gets one visit, so sales from second visits are not included.
 
 Tool: https://ascentvision.org/tools/bead-subscriber-ramp-estimator/
+Sources: https://www.law.cornell.edu/cfr/text/47/1.7001
 
 ## Research
 

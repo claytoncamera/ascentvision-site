@@ -260,6 +260,7 @@ p { margin: 0 0 1em; }
 .study tr.hq-county th, .study tr.hq-county td { background: #e7eef8; font-weight: 650; }
 .table-wrap.ramp-table table { min-width: 640px; }
 .table-wrap.ramp-table thead th { white-space: nowrap; overflow-wrap: normal; }
+.calc .ramp-table th, .calc .ramp-table td { padding-inline: 6px; }
 .table-wrap.compare table { min-width: 0; }
 .table-wrap.compare tbody th { white-space: normal; }
 .table-wrap.compare th, .table-wrap.compare td { overflow-wrap: break-word; } /* "anywhere" split short words into pieces on phones */
@@ -357,6 +358,7 @@ html:not(.js) .achip kbd { display: none; }
 .calc__fields .field input, .calc__fields .field select { width: 100%; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 8px; background: #fff; font: inherit; color: inherit; }
 .calc__fields .field select:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3px rgba(31, 91, 216, 0.18); }
 .calc__fields .field > span { font-size: 0.9rem; }
+.calc__fields .field { align-content: start; }
 .calc__channels { grid-column: 1 / -1; border: 0; padding: 0; margin: 4px 0 0; }
 .calc__channels legend { font-weight: 700; margin-bottom: 10px; }
 .calc__channels legend em { font-weight: 400; color: var(--muted); font-style: normal; }
@@ -373,18 +375,12 @@ html:not(.js) .achip kbd { display: none; }
 .scorecard__q { border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px 12px; margin: 0 0 12px; background: var(--paper); }
 .scorecard__q legend { font-weight: 750; padding: 0 4px; }
 .scorecard__n { display: inline-grid; place-items: center; width: 1.5rem; height: 1.5rem; margin-right: 6px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 0.85rem; }
-.scorecard__opts { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); }
-.scorecard__opt { display: flex; gap: 8px; align-items: flex-start; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 8px; background: #fff; cursor: pointer; }
-.scorecard__opt:has(input:checked) { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(31, 91, 216, 0.18); }
-.scorecard__opt input { margin-top: 0.25em; }
-.checklist__count { margin: 0 0 12px; }
 .checklist__item { display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; margin: 0 0 10px; border: 1.5px solid var(--line); border-radius: 8px; background: #fff; cursor: pointer; }
 .checklist__item:has(input:checked) { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(31, 91, 216, 0.18); }
 .checklist__item input { margin-top: 0.3em; }
 .checklist textarea { width: 100%; min-height: 10rem; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 8px; font: inherit; color: inherit; background: #fff; }
 @media (max-width: 620px) {
   .calc.scorecard { padding: 16px; }
-  .scorecard__opts { grid-template-columns: 1fr; }
 }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .only-nojs { display: none; }

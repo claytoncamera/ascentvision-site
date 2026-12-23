@@ -2,145 +2,192 @@
 // and there is no form to submit. The page prints a worked example as plain HTML, so it reads the same without this
 // script; the script only recomputes the results as the numbers change.
 //
-// The formulas, as the page states them in words:
-//   monthly coverage cap          = passings released x door-knocking coverage cadence / 100
-//   conversations in a month      = min(remaining uncovered passings, monthly coverage cap)
-//   orders in a month             = conversations x conversation-to-order rate / 100
-//   new active subscribers        = orders x order-to-install completion rate / 100
-//   cumulative active subscribers = sum of new active subscribers through that month
-//   remaining uncovered passings  = passings released - conversations so far
+// The formulas, month by month, as the page states them in words:
+//   homes visited        = the smaller of homes not yet visited and (passings released x monthly visit share / 100)
+//   conversations        = homes visited x answer share / 100          (nobody home = a visit, not a conversation)
+//   orders               = conversations x order rate / 100
+//   orders that complete = orders x completion rate / 100              (the rest are cancelled that month and never wait)
+//   installs finished    = the smaller of (waiting last month + orders that complete) and the crew limit
+//   waiting for a crew   = waiting last month + orders that complete - installs finished
+//   active subscribers   = installs finished so far
+//   reps needed          = homes visited in a full month / (homes a rep visits in a day x working days), rounded up
+// So at the end of every month: orders so far = installs so far + cancelled so far + waiting for a crew.
 
+const BLANK = (v) => v == null || String(v).trim() === '';
 const num = (v) => {
-  const n = typeof v === 'number' ? v : parseFloat(String(v == null ? '' : v).replace(/,/g, ''));
+  const n = BLANK(v) ? NaN : Number(String(v).replace(/[,\s]/g, ''));
   return Number.isFinite(n) ? n : NaN;
 };
-const bad = (error) => ({ ok: false, error });
+const bad = (field, error) => ({ ok: false, field, error });
 const fmt = (n) => Number(n).toLocaleString('en-US', { maximumFractionDigits: 1 });
-const pct = (n) => n.toFixed(2) + '%';
+const plural = (n, one) => fmt(n) + ' ' + one + (fmt(n) === '1' ? '' : 's');
+// Repeated subtraction can leave a sliver such as 0.0000000001 of a home: treat it as none.
+const tidy = (n) => (n < 1e-6 ? 0 : n);
+const roundUp = (n) => Math.ceil(Number(n.toFixed(6)));
+const roundDown = (n) => Math.floor(Number(n.toFixed(6)));
 
-export const EXAMPLE = { passings: 2000, coverage: 25, orderRate: 20, installRate: 80, months: 6 };
+export const EXAMPLE = { passings: 4000, coverage: 25, answerRate: 50, orderRate: 20, installRate: 80, crewLimit: 60, months: 6, homesPerDay: 40, workDays: 20 };
+export const COLUMNS = ['Month', 'Visited', 'Conversations', 'Orders', 'Installed', 'Waiting', 'Active', 'Not visited'];
 
-/** { passings, coverage, orderRate, installRate, months } -> { ok: true, ... } or { ok: false, error }. */
+/** The EXAMPLE fields -> { ok: true, ramp, ... } or { ok: false, field, error }. crewLimit, homesPerDay and workDays may be blank. */
 export function plan(input = {}) {
   const passings = num(input.passings);
   const coverage = num(input.coverage);
+  const answerRate = num(input.answerRate);
   const orderRate = num(input.orderRate);
   const installRate = num(input.installRate);
   const months = num(input.months);
-  if (!(passings >= 1) || !Number.isInteger(passings)) return bad('Enter passings released as a whole number of at least 1.');
-  if (!(coverage > 0 && coverage <= 100)) return bad('Enter door-knocking coverage cadence as a percent greater than 0 and up to 100.');
-  if (!(orderRate >= 0 && orderRate <= 100)) return bad('Enter the conversation-to-order rate as a percent, 0 to 100.');
-  if (!(installRate >= 0 && installRate <= 100)) return bad('Enter the order-to-install completion rate as a percent, 0 to 100.');
-  if (!(months >= 1) || !Number.isInteger(months) || months > 24) return bad('Enter the planning horizon as a whole number of months, 1 to 24.');
+  const crewLimit = BLANK(input.crewLimit) ? null : num(input.crewLimit);
+  const homesPerDay = BLANK(input.homesPerDay) ? null : num(input.homesPerDay);
+  const workDays = BLANK(input.workDays) ? null : num(input.workDays);
+  if (!(passings >= 1) || !Number.isInteger(passings)) return bad('passings', 'Enter the passings released as a whole number of at least 1.');
+  if (!(coverage > 0 && coverage <= 100)) return bad('coverage', 'Enter the share of homes visited each month as a percent above 0 and up to 100.');
+  if (!(answerRate >= 0 && answerRate <= 100)) return bad('answerRate', 'Enter the share of visits that become a conversation as a percent, 0 to 100.');
+  if (!(orderRate >= 0 && orderRate <= 100)) return bad('orderRate', 'Enter the share of conversations that become an order as a percent, 0 to 100.');
+  if (!(installRate >= 0 && installRate <= 100)) return bad('installRate', 'Enter the share of orders that end in a finished install as a percent, 0 to 100.');
+  if (crewLimit !== null && (!(crewLimit >= 1) || !Number.isInteger(crewLimit))) return bad('crewLimit', 'Enter the most installs crews can finish in a month as a whole number of at least 1, or leave it blank for no limit.');
+  if (!(months >= 1) || !Number.isInteger(months) || months > 24) return bad('months', 'Enter the months to plan as a whole number, 1 to 24.');
+  if (homesPerDay !== null && !(homesPerDay > 0)) return bad('homesPerDay', 'Enter the homes one rep visits in a working day as a number above 0, or leave it blank.');
+  if (workDays !== null && !(workDays > 0 && workDays <= 31)) return bad('workDays', 'Enter the working days in a month as a number above 0 and up to 31, or leave it blank.');
 
-  const monthlyCap = (passings * coverage) / 100;
-  let remaining = passings;
-  let cumulative = 0;
+  const homesPerMonth = (passings * coverage) / 100;
+  // The share of visited homes that end as a finished install.
+  const yieldRate = (answerRate * orderRate * installRate) / 1e6;
+  let notVisited = passings;
+  let waiting = 0;
+  let active = 0;
   const ramp = [];
   for (let month = 1; month <= months; month++) {
-    const conversations = Math.min(remaining, monthlyCap);
-    remaining -= conversations;
+    const visited = Math.min(notVisited, homesPerMonth);
+    notVisited = tidy(notVisited - visited);
+    const conversations = (visited * answerRate) / 100;
     const orders = (conversations * orderRate) / 100;
-    const installs = (orders * installRate) / 100;
-    cumulative += installs;
-    ramp.push({ month, conversations, orders, installs, cumulative, remaining });
+    const completing = (orders * installRate) / 100;
+    const ready = waiting + completing;
+    const installs = crewLimit === null ? ready : Math.min(ready, crewLimit);
+    waiting = tidy(ready - installs);
+    active += installs;
+    ramp.push({ month, visited, conversations, orders, cancelled: orders - completing, installs, waiting, active, notVisited });
   }
-  const monthsToCover = Math.ceil(100 / coverage);
-  const first = ramp[0];
   const last = ramp[ramp.length - 1];
-  const notes = scenarioNotes({ passings, coverage, orderRate, installRate, months, monthlyCap, monthsToCover, first, last });
-  return {
-    ok: true,
-    passings,
-    coverage,
-    orderRate,
-    installRate,
-    months,
-    monthlyCap,
-    monthsToCover,
-    first,
-    last,
+  // The pace is the same every month until the homes run out, so if orders outrun crews they do it from month 1.
+  const shortMonths = crewLimit === null ? 0 : ramp.filter((r) => tidy(r.orders - r.cancelled - crewLimit) > 0).length;
+  const peak = ramp.reduce((a, r) => (r.waiting > a.waiting ? r : a), ramp[0]);
+  const cleared = shortMonths ? ramp.find((r) => r.month > peak.month && r.waiting === 0) || null : null;
+  const people = homesPerDay === null && workDays === null ? 'blank' : homesPerDay === null || workDays === null ? 'half' : 'ok';
+  const r = {
+    ok: true, passings, coverage, answerRate, orderRate, installRate, crewLimit, months, homesPerDay, workDays, people,
     ramp,
-    notes,
+    first: ramp[0],
+    last,
+    homesPerMonth,
+    monthsToVisit: roundUp(100 / coverage),
+    noAnswer: tidy(ramp.reduce((sum, x) => sum + x.visited - x.conversations, 0)),
+    shortMonths,
+    peak,
+    cleared,
+    // How to stop the line forming: the most homes a month crews can keep up with, or the installs a month the pace needs.
+    keepUpHomes: shortMonths ? roundDown(crewLimit / yieldRate) : null,
+    keepUpInstalls: shortMonths ? roundUp(homesPerMonth * yieldRate) : null,
+    reps: people === 'ok' ? roundUp(homesPerMonth / (homesPerDay * workDays)) : null,
   };
+  r.notes = scenarioNotes(r);
+  return r;
 }
 
-function scenarioNotes({ passings, coverage, orderRate, installRate, months, monthlyCap, monthsToCover, first, last }) {
-  const notes = [
-    'These figures use only the numbers entered: ' + fmt(passings) + ' passings released, a coverage cadence of ' + pct(coverage) + ' of those passings each month, a conversation-to-order rate of ' + pct(orderRate) + ', and an order-to-install completion rate of ' + pct(installRate) + '.',
-    'At that cadence, about ' + fmt(monthlyCap) + ' conversations can happen in a full coverage month. Month 1 on these inputs: ' + fmt(first.conversations) + ' conversations, ' + fmt(first.orders) + ' orders, ' + fmt(first.installs) + ' new active subscribers.',
-  ];
-  if (monthsToCover <= months) {
-    notes.push('Released passings are fully covered after ' + monthsToCover + ' month' + (monthsToCover === 1 ? '' : 's') + ' at this cadence. Later months in the horizon add no new conversations unless more passings are released.');
+function scenarioNotes(r) {
+  const notes = [];
+  const pace = 'The team visits ' + plural(r.homesPerMonth, 'home') + ' a month';
+  if (r.monthsToVisit <= r.months) notes.push(pace + ' and finishes the first visits in month ' + r.monthsToVisit + '.');
+  else notes.push(pace + '. At that pace the first visits take ' + r.monthsToVisit + ' months, so ' + plural(r.last.notVisited, 'home') + ' will not have been visited when this plan ends.');
+  if (r.crewLimit === null) {
+    notes.push('No crew limit is entered, so every order that will complete is installed in the month it is taken. Enter the limit before you rely on the dates.');
+  } else if (!r.shortMonths) {
+    notes.push('Crews keep up in every month. The busiest month has ' + plural(r.first.installs, 'install') + ' and crews can finish ' + fmt(r.crewLimit) + '.');
   } else {
-    notes.push('At this cadence, released passings are not fully covered inside the ' + months + '-month horizon. Uncovered passings remain at the end of the horizon: ' + fmt(last.remaining) + '.');
+    notes.push('Orders outrun crews in ' + (r.shortMonths > 1 ? 'months 1 to ' + r.shortMonths : 'month 1') + '. The line is longest at the end of month ' + r.peak.month + ': ' + plural(r.peak.waiting, 'order') + ', or ' + plural(r.peak.waiting / r.crewLimit, 'month') + ' of crew work.');
+    notes.push('To stop the line forming, visit no more than ' + plural(r.keepUpHomes, 'home') + ' a month (' + Math.floor((r.keepUpHomes / r.passings) * 10000) / 100 + ' percent of this phase), by slowing the team or releasing streets later. Or add crews until they can finish ' + plural(r.keepUpInstalls, 'install') + ' a month.');
+    if (r.cleared) notes.push('Crews clear the line in month ' + r.cleared.month + '.');
+    else notes.push(plural(r.last.waiting, 'order') + ' will still be waiting when this plan ends.' + (r.months < 24 ? ' Add months to see when the line clears.' : ''));
   }
-  notes.push('Projected active subscribers at the end of month ' + months + ': ' + fmt(last.cumulative) + '. This is arithmetic on the inputs, not a forecast and not a promise of installs.');
+  if (r.noAnswer > 0) notes.push('The rep gets no conversation at ' + plural(r.noAnswer, 'home') + ', and this plan does not go back to them.');
+  if (r.people === 'half') notes.push('Fill in both people fields to see the reps needed.');
   return notes;
 }
 
+const NO_LIMIT = 'No crew limit entered';
 export function cells(r) {
   return [
-    ['month1-conversations', fmt(r.first.conversations)],
-    ['month1-orders', fmt(r.first.orders)],
-    ['month1-installs', fmt(r.first.installs)],
-    ['months-to-cover', String(r.monthsToCover)],
-    ['ending-subscribers', fmt(r.last.cumulative)],
-    ['remaining-passings', fmt(r.last.remaining)],
+    ['active-end', fmt(r.last.active)],
+    ['short-months', r.crewLimit === null ? NO_LIMIT : r.shortMonths > 1 ? '1 to ' + r.shortMonths : r.shortMonths ? '1 only' : 'None'],
+    ['waiting-peak', r.crewLimit === null ? NO_LIMIT : r.shortMonths ? fmt(r.peak.waiting) + ' (end of month ' + r.peak.month + ')' : '0'],
+    ['line-clears', r.crewLimit === null ? NO_LIMIT : r.cleared ? 'Month ' + r.cleared.month : r.shortMonths ? 'Not in this plan' : 'No line forms'],
+    ['months-to-visit', fmt(r.monthsToVisit)],
+    ['not-visited', fmt(r.last.notVisited)],
+    ['no-answer', fmt(r.noAnswer)],
+    ['reps', r.people === 'ok' ? fmt(r.reps) : r.people === 'half' ? 'Fill in both people fields' : 'Not worked out'],
   ];
 }
 
-export function rampRows(r) {
-  return r.ramp.map((row) => [
-    String(row.month),
-    fmt(row.conversations),
-    fmt(row.orders),
-    fmt(row.installs),
-    fmt(row.cumulative),
-    fmt(row.remaining),
-  ]);
-}
+const rowValues = (row) => [row.month, row.visited, row.conversations, row.orders, row.installs, row.waiting, row.active, row.notVisited];
+export const rampRows = (r) => r.ramp.map((row) => rowValues(row).map(fmt));
+
+/** The monthly table as tab-separated text, ready to paste into a spreadsheet: no thousands commas. */
+export const tableText = (r) => [COLUMNS, ...r.ramp.map((row) => rowValues(row).map((n) => String(Number(n.toFixed(1)))))].map((row) => row.join('\t')).join('\n');
+
+export const announce = (r) =>
+  'Active subscribers at the end: ' + fmt(r.last.active) + '. ' +
+  (r.crewLimit === null ? 'No crew limit entered.' : r.shortMonths ? 'Most orders waiting for a crew: ' + fmt(r.peak.waiting) + ', at the end of month ' + r.peak.month + '.' : 'Crews keep up in every month.') +
+  ' Homes not yet visited at the end: ' + fmt(r.last.notVisited) + '.';
 
 function init(root) {
   const fields = root.querySelector('[data-calc-fields]');
   if (!fields) return;
-  const field = (name) => fields.querySelector('[name="' + name + '"]');
   const set = (sel, text) => { const el = root.querySelector(sel); if (el) el.textContent = text; };
+  const el = (tag, text) => { const node = document.createElement(tag); node.textContent = text; return node; };
   const live = root.querySelector('[data-calc-live]');
   const notesEl = root.querySelector('[data-out="notes"]');
   const rampEl = root.querySelector('[data-out="ramp"]');
+  const copyBtn = root.querySelector('[data-copy-table]');
   let timer = 0;
+  let current = null;
 
-  const read = () => ({
-    passings: field('passings').value,
-    coverage: field('coverage').value,
-    orderRate: field('orderRate').value,
-    installRate: field('installRate').value,
-    months: field('months').value,
-  });
+  const say = (text, delay) => { clearTimeout(timer); if (live) timer = setTimeout(() => { live.textContent = text; }, delay); };
+  // A number box holding text reports an empty value: pass the text on as an error, not as a blank.
+  const read = () => Object.fromEntries([...fields.querySelectorAll('input')].map((i) => [i.name, i.validity && i.validity.badInput ? 'not a number' : i.value]));
 
-  const render = (announce) => {
+  const render = (now) => {
     const r = plan(read());
     root.classList.toggle('is-invalid', !r.ok);
-    clearTimeout(timer);
-    if (!r.ok) {
-      set('[data-calc-error]', r.error);
-      if (live) timer = setTimeout(() => { live.textContent = r.error; }, announce ? 0 : 700);
-      return;
-    }
-    set('[data-calc-error]', '');
+    for (const i of fields.querySelectorAll('input')) i.setAttribute('aria-invalid', String(!r.ok && i.name === r.field));
+    set('[data-calc-error]', r.ok ? '' : r.error);
+    if (copyBtn) copyBtn.disabled = !r.ok;
+    set('[data-copy-status]', '');
+    if (!r.ok) return say(r.error, now ? 0 : 700);
+    current = r;
     for (const [name, text] of cells(r)) set('[data-out="' + name + '"]', text);
-    if (notesEl) notesEl.innerHTML = r.notes.map((n) => '<li>' + n.replace(/</g, '&lt;') + '</li>').join('');
+    if (notesEl) notesEl.replaceChildren(...r.notes.map((n) => el('li', n)));
     if (rampEl) {
-      rampEl.innerHTML = rampRows(r).map((row) => '<tr><th scope="row">' + row[0] + '</th><td>' + row[1] + '</td><td>' + row[2] + '</td><td>' + row[3] + '</td><td>' + row[4] + '</td><td>' + row[5] + '</td></tr>').join('');
+      rampEl.replaceChildren(...rampRows(r).map((row) => {
+        const tr = document.createElement('tr');
+        tr.append(...row.map((text, i) => el(i ? 'td' : 'th', text)));
+        tr.firstChild.setAttribute('scope', 'row');
+        return tr;
+      }));
     }
-    const say = 'Month 1 new active subscribers ' + fmt(r.first.installs) + '. Ending active subscribers ' + fmt(r.last.cumulative) + '. Remaining passings ' + fmt(r.last.remaining) + '.';
-    if (live) timer = setTimeout(() => { live.textContent = say; }, announce ? 0 : 700);
+    say(announce(r), now ? 0 : 700);
   };
 
   fields.addEventListener('input', () => render(false));
-  fields.addEventListener('change', () => render(false));
   fields.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); render(true); } });
+  if (copyBtn && navigator.clipboard && navigator.clipboard.writeText) {
+    copyBtn.hidden = false;
+    copyBtn.addEventListener('click', async () => {
+      let done = 'Table copied. Paste it into a spreadsheet.';
+      try { await navigator.clipboard.writeText(tableText(current)); } catch { done = 'The browser blocked copying. Select the table and copy it instead.'; }
+      set('[data-copy-status]', done);
+    });
+  }
   root.classList.add('is-ready');
   render(false);
 }
