@@ -167,6 +167,9 @@ p { margin: 0 0 1em; }
 .hero2 h1 { font-size: clamp(2.2rem, 4.4vw, 3.35rem); letter-spacing: -0.03em; line-height: 1.04; margin-bottom: 20px; }
 .hero2 .hl { color: var(--accent-bright); display: block; }
 .hero2 .lead { color: rgba(255, 255, 255, 0.78); max-width: 58ch; }
+.hero2__rep { margin: 18px 0 0; color: rgba(255, 255, 255, 0.78); font-size: 0.98rem; }
+.hero2__rep a { color: #fff; }
+.apply__intro { color: var(--ink-2); margin: 0 0 24px; }
 .kicker { text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.78rem; font-weight: 700; color: var(--mint); margin-bottom: 18px; }
 @media (max-width: 900px) { .hero2__grid { grid-template-columns: 1fr; } }
 
@@ -294,6 +297,9 @@ p { margin: 0 0 1em; }
 .apply__bar li.is-now::after { transform: scaleX(0.5); }
 .apply__count { margin: 0; }
 .astep { display: grid; gap: 14px; align-content: start; }
+/* The header is sticky (two rows on phones), so a step scrolled to the top must clear it. */
+.astep { scroll-margin-top: 90px; }
+@media (max-width: 720px) { .astep { scroll-margin-top: 112px; } }
 @media (prefers-reduced-motion: no-preference) { .astep.is-active { animation: step-in 0.4s ease both; } }
 @keyframes step-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 .astep__n { margin: 0; font-size: 0.8rem; font-weight: 700; color: var(--muted); letter-spacing: 0.08em; }

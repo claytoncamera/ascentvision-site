@@ -49,6 +49,8 @@ const showError = (form, text) => {
 
 // ---- submit ------------------------------------------------------------------
 function initSubmit(form) {
+  // Back from the thanks page can restore this page with the button still disabled.
+  addEventListener('pageshow', (e) => { const b = form.querySelector('button[type=submit]'); if (e.persisted && b) b.disabled = false; });
   form.addEventListener('submit', async (e) => {
     fillSource(form);
     const missing = [...form.querySelectorAll('[required]')].find((el) => {
@@ -57,7 +59,9 @@ function initSubmit(form) {
     });
     if (missing) {
       e.preventDefault();
-      showError(form, 'Please fill in your ' + (missing.closest('label')?.querySelector('span')?.textContent || 'details').toLowerCase() + '.');
+      // A label that already starts with "Your" would read "your your name".
+      const what = (missing.closest('label')?.querySelector('span')?.textContent || 'details').trim().toLowerCase().replace(/^your\s+/, '');
+      showError(form, 'Please fill in your ' + what + '.');
       missing.focus();
       return;
     }

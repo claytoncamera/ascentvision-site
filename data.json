@@ -82,7 +82,7 @@
     },
     {
       "@type": "dcat:Dataset",
-      "identifier": "https://doi.org/10.5281/zenodo.25432129",
+      "identifier": "https://ascentvision.org/research/florida-fiber-expansion-2026/#dataset",
       "title": "Florida Fiber Availability by County, June 2026",
       "description": "Residential fiber availability for all 67 Florida counties, compiled by Ascent Vision LLC from FCC Broadband Data Collection filings as of June 30, 2026, with Florida broadband and BEAD location counts. Published under CC BY 4.0.",
       "accessLevel": "public",

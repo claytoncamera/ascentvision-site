@@ -69,6 +69,15 @@ Disallow: /standards/thanks/
 Disallow: /apply/thanks/
 Disallow: /partner-with-us/thanks/
 
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /work-with-us/thanks/
+Disallow: /providers/thanks/
+Disallow: /sell-with-us/thanks/
+Disallow: /standards/thanks/
+Disallow: /apply/thanks/
+Disallow: /partner-with-us/thanks/
+
 User-agent: Google-Extended
 Allow: /
 Disallow: /work-with-us/thanks/
