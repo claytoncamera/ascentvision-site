@@ -355,7 +355,7 @@ html:not(.js) .achip kbd { display: none; }
 .calc h2 { margin-top: 0; }
 .calc h3 { font-size: 1.05rem; margin: 18px 0 10px; }
 .calc__fields { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
-.calc__fields .field input, .calc__fields .field select { width: 100%; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 8px; background: #fff; font: inherit; color: inherit; }
+.calc__fields .field input, .calc__fields .field select { width: 100%; padding: 10px 12px; border: 1.5px solid var(--line-field); border-radius: 8px; background: #fff; font: inherit; color: inherit; }
 .calc__fields .field select:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3px rgba(31, 91, 216, 0.18); }
 .calc__fields .field > span { font-size: 0.9rem; }
 .calc__fields .field { align-content: start; }
@@ -378,7 +378,7 @@ html:not(.js) .achip kbd { display: none; }
 .checklist__item { display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; margin: 0 0 10px; border: 1.5px solid var(--line); border-radius: 8px; background: #fff; cursor: pointer; }
 .checklist__item:has(input:checked) { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(31, 91, 216, 0.18); }
 .checklist__item input { margin-top: 0.3em; }
-.checklist textarea { width: 100%; min-height: 10rem; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 8px; font: inherit; color: inherit; background: #fff; }
+.checklist textarea { width: 100%; min-height: 10rem; padding: 10px 12px; border: 1.5px solid var(--line-field); border-radius: 8px; font: inherit; color: inherit; background: #fff; }
 @media (max-width: 620px) {
   .calc.scorecard { padding: 16px; }
 }
