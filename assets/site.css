@@ -101,6 +101,7 @@ p { margin: 0 0 1em; }
 .ticks li { padding-left: 22px; position: relative; margin-bottom: 6px; }
 .ticks li::before { content: ''; position: absolute; left: 2px; top: 0.6em; width: 8px; height: 8px; background: var(--accent); border-radius: 2px; }
 .cta-box { margin-top: 40px; padding: 28px; background: var(--paper-2); border-radius: 12px; }
+.cta-box + h2 { margin-top: 48px; }
 
 .entry { padding: 28px; background: #fff; border: 1px solid var(--line); border-radius: 12px; scroll-margin-top: 80px; }
 .entry__meta { color: var(--muted); font-size: 0.95rem; margin-top: -0.3em; }
@@ -261,7 +262,10 @@ p { margin: 0 0 1em; }
 .table-wrap.ramp-table thead th { white-space: nowrap; overflow-wrap: normal; }
 .table-wrap.compare table { min-width: 0; }
 .table-wrap.compare tbody th { white-space: normal; }
-.table-wrap.compare td, .table-wrap.compare th { overflow-wrap: anywhere; }
+.table-wrap.compare th, .table-wrap.compare td { overflow-wrap: break-word; } /* "anywhere" split short words into pieces on phones */
+.table-wrap.compare td a { overflow-wrap: anywhere; } /* long addresses still break */
+@media (max-width: 560px) { .table-wrap.compare th, .table-wrap.compare td { padding: 9px 6px; } .table-wrap.compare td { hyphens: auto; } .table-wrap.compare table { font-size: 0.92rem; } }
+.table-wrap.compare.names td { hyphens: manual; overflow-wrap: anywhere; } /* web addresses: no added hyphens */
 .chart { margin: 12px 0 20px; max-width: 100%; }
 .chart svg { width: 100%; height: auto; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
 .chart figcaption { margin-top: 8px; }
