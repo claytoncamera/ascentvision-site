@@ -36,8 +36,8 @@ Ascent Vision publishes no testimonials, prices, pay figures or result figures i
 - [Outsourced Fiber Sales Teams for Providers | Ascent Vision](https://ascentvision.org/providers/): Outsourced fiber sales teams, door to door, remote or both. Start with one market, pay per completed install and get a weekly report by rep.
 - [Fiber Internet Subscriber Acquisition Partner | Ascent Vision](https://ascentvision.org/partner-with-us/): Hire a fiber subscriber acquisition partner for one US market or many. Door-to-door, remote by phone, or both. A founder replies.
 - [How We Sell: Our Standards at the Door | Ascent Vision](https://ascentvision.org/standards/): The rules every Ascent Vision door-to-door rep agrees to: say who you are, present only the real offer, take no for an answer, and follow every order to install.
-- [Field Sales Reporting & Accountability | Ascent Vision](https://ascentvision.org/results/): How Ascent Vision defines a fiber field-sales result, the four weekly territory metrics it reports, and why it publishes no blanket take-rate claims.
-- [Verify an Ascent Vision Representative | Ascent Vision](https://ascentvision.org/verify-a-rep/): How to verify an Ascent Vision representative, what a visit looks like, what a representative will never ask for, and how to report a concern.
+- [Field Sales Reporting & Accountability | Ascent Vision](https://ascentvision.org/results/): How Ascent Vision defines a fiber field-sales result, the four weekly metrics it reports, and a free weekly report template with every column defined.
+- [Verify an Ascent Vision Representative | Ascent Vision](https://ascentvision.org/verify-a-rep/): How to verify an Ascent Vision representative and report a concern, with a free printable card: seven checks for any door-to-door internet seller.
 - [Tallahassee HQ: Nationwide Fiber Sales Teams](https://ascentvision.org/tallahassee/): Ascent Vision LLC is headquartered in Tallahassee, FL. Nationwide Fiber Sales Teams for fiber internet providers and dealers across the United States.
 - [US Fiber Availability by State, June 2026 | Ascent Vision](https://ascentvision.org/research/us-fiber-expansion-2026/): FCC filings as of June 30, 2026: residential fiber availability in all 50 states and DC, with NTIA BEAD allocations. Download the state CSV.
 - [Florida Fiber by County, June 2026 | Ascent Vision](https://ascentvision.org/research/florida-fiber-expansion-2026/): FCC filings as of June 30, 2026: residential fiber availability in Florida and Leon County, with BEAD location counts. Download the county CSV.
@@ -103,7 +103,7 @@ Ascent Vision publishes no testimonials, prices, pay figures or result figures i
 ## Research
 
 - [Croissant metadata (croissant.json)](https://ascentvision.org/research/croissant.json): machine-readable description of both fiber datasets.
-- [DCAT-US data catalog (data.json)](https://ascentvision.org/data.json): machine-readable DCAT-US v1.1 catalog of both fiber datasets.
+- [DCAT-US data catalog (data.json)](https://ascentvision.org/data.json): machine-readable DCAT-US v1.1 catalog of the fiber datasets.
 - Zenodo Concept DOI (all versions): https://doi.org/10.5281/zenodo.25432129
 - Zenodo v2026.12.2 DOI: https://doi.org/10.5281/zenodo.25455564
 - Hugging Face dataset: https://huggingface.co/datasets/ascentvision/us-fiber-expansion-data
@@ -113,10 +113,11 @@ Ascent Vision publishes no testimonials, prices, pay figures or result figures i
 
 - [US fiber availability by state CSV](https://ascentvision.org/research/us-fiber-expansion-2026/us-fiber-expansion-2026.csv): the national row plus 50 states and the District of Columbia.
 - [US fiber availability by state JSON](https://ascentvision.org/research/us-fiber-expansion-2026/us-fiber-expansion-2026.json): the same figures as the CSV, with publisher, license and source notes.
+- [North Carolina fiber availability by county CSV](https://ascentvision.org/research/us-fiber-expansion-2026/north-carolina-fiber-by-county-2026.csv): all 100 counties, homes and businesses, December 2025 beside June 2026.
 - [Florida fiber availability by county CSV](https://ascentvision.org/research/florida-fiber-expansion-2026/florida-fiber-expansion-2026.csv): the statewide row plus all 67 Florida counties.
 - [Florida fiber availability by county JSON](https://ascentvision.org/research/florida-fiber-expansion-2026/florida-fiber-expansion-2026.json): the same figures as the CSV, with publisher, license and source notes.
 - [Croissant metadata (croissant.json)](https://ascentvision.org/research/croissant.json): machine-readable description of both fiber datasets.
-- [DCAT-US data catalog (data.json)](https://ascentvision.org/data.json): machine-readable DCAT-US v1.1 catalog of both fiber datasets.
+- [DCAT-US data catalog (data.json)](https://ascentvision.org/data.json): machine-readable DCAT-US v1.1 catalog of the fiber datasets.
 - Zenodo Concept DOI (all versions): https://doi.org/10.5281/zenodo.25432129
 - Zenodo v2026.12.2 DOI: https://doi.org/10.5281/zenodo.25455564
 - Hugging Face dataset: https://huggingface.co/datasets/ascentvision/us-fiber-expansion-data

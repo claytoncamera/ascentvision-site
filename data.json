@@ -23,7 +23,7 @@
       },
       "landingPage": "https://ascentvision.org/research/us-fiber-expansion-2026/",
       "issued": "2026-12-19",
-      "modified": "2026-12-20",
+      "modified": "2026-12-23",
       "spatial": "United States",
       "keyword": [
         "broadband",
@@ -98,7 +98,7 @@
       },
       "landingPage": "https://ascentvision.org/research/florida-fiber-expansion-2026/",
       "issued": "2026-12-19",
-      "modified": "2026-12-20",
+      "modified": "2026-12-23",
       "spatial": "Florida, United States",
       "keyword": [
         "broadband",
@@ -153,6 +153,47 @@
           "@type": "dcat:Distribution",
           "title": "Kaggle dataset",
           "accessURL": "https://www.kaggle.com/datasets/claytoncamera/us-fiber-expansion-data"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "https://ascentvision.org/research/us-fiber-expansion-2026/#north-carolina-dataset",
+      "title": "North Carolina Fiber Availability by County, June 2026",
+      "description": "Fiber availability for homes and businesses in all 100 North Carolina counties, read from the FCC National Broadband Map for the filings as of December 31, 2025 and June 30, 2026. A column marks nine counties where one provider's home listings are absent from the later filing. Compiled by Ascent Vision LLC. Published under CC BY 4.0.",
+      "accessLevel": "public",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "publisher": {
+        "@type": "org:Organization",
+        "name": "Ascent Vision LLC"
+      },
+      "contactPoint": {
+        "@type": "vcard:Contact",
+        "fn": "Ascent Vision LLC",
+        "hasURL": "https://ascentvision.org/providers/#talk"
+      },
+      "landingPage": "https://ascentvision.org/research/us-fiber-expansion-2026/#north-carolina-counties",
+      "issued": "2026-12-23",
+      "modified": "2026-12-23",
+      "spatial": "North Carolina, United States",
+      "keyword": [
+        "broadband",
+        "fiber",
+        "North Carolina",
+        "FCC Broadband Data Collection",
+        "county",
+        "open data"
+      ],
+      "references": [
+        "https://broadbandmap.fcc.gov/area-summary/fixed?version=jun2026"
+      ],
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "title": "North Carolina fiber availability by county CSV",
+          "downloadURL": "https://ascentvision.org/research/us-fiber-expansion-2026/north-carolina-fiber-by-county-2026.csv",
+          "mediaType": "text/csv",
+          "format": "CSV"
         }
       ]
     }
