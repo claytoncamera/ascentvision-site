@@ -61,7 +61,7 @@
     <p class="eyebrow"><a href="/answers/">Answers</a> · Research</p>
     <h1>US fiber availability by state, June 2026</h1>
     <p class="entry__meta">Ascent Vision · Published December 19, 2026 · FCC availability as of June 30, 2026 · Last updated December 23, 2026</p>
-    <p class="answer"><strong>Internet providers reported fiber at 100/20 Mbps available at 57.12% of US residential units (houses and apartments) as of June 30, 2026, up from 55.81% six months earlier.</strong> The filed share rose in 41 states and the District of Columbia. The largest gains were Wyoming (8.19 points), New Hampshire (5.53 points) and West Virginia (5.00 points). It fell in 9 states, most in Iowa (11.14 points). A lower figure is a change in the filed data, which can include the FCC's count of units. It does not show that homes lost service.</p>
+    <p class="answer"><strong>Internet providers reported fiber at 100/20 Mbps available at 57.12% of US residential units (houses and apartments) as of June 30, 2026, up from 55.81% six months earlier.</strong> The filed share rose in 41 states and the District of Columbia. The largest gains were Wyoming (8.19 points), New Hampshire (5.53 points) and West Virginia (5.00 points). It fell in 9 states, most in Iowa (11.14 points). In 7 of those 9, the filed share of businesses with fiber rose. We also checked six counties, two of them in those nine states (Iowa and Kentucky). In each, one provider's home listings are absent from the June filing. Read the falls as a change in what was filed, not as proof that homes lost fiber.</p>
     <p>FCC Broadband Data Collection filings as of June 30, 2026 report fiber at 57.12% of 162,337,785 residential units nationwide at 100/20 Mbps. The same filing covers all 50 states and the District of Columbia. In Florida, the headquarters state of Ascent Vision LLC in Tallahassee, FL, fiber reached 58.54% of 11,494,552 residential units. NTIA's BEAD allocations for the 50 states and the District of Columbia, announced June 26, 2023, sum to 40,964,089,337.30 dollars. NTIA's BEAD Progress Dashboard, last refreshed November 3, 2026, reports that all 56 states and territories have NTIA approval of their Final Proposals. The prior FCC filing as of December 31, 2025 reported fiber at 55.81% on the national row.</p>
     <p><a href="/research/us-fiber-expansion-2026/us-fiber-expansion-2026.csv">Download the state CSV</a> (the national row plus 51 state and District of Columbia rows). Each row cites the FCC file vintages and the NTIA BEAD source. <a href="/research/croissant.json">Download the Croissant metadata (croissant.json)</a>.</p>
     <p>This dataset is published by Ascent Vision LLC under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International license (CC BY 4.0)</a>. You may share and adapt the figures if you credit Ascent Vision LLC and link to this page.</p>
@@ -83,7 +83,7 @@
   </table></div>
 
     <h2>Highest and lowest fiber availability</h2>
-    <p>These tables and the charts rank the 50 states and the District of Columbia by the FCC residential fiber share at 100/20 Mbps in the June 2026 vintage. A high share means providers report fiber at more homes. A low share means more of the remaining work is still in the build.</p>
+    <p>These tables and the charts rank the 50 states and the District of Columbia by the FCC residential fiber share at 100/20 Mbps in the June 2026 vintage. A high share means providers report fiber at more homes. A low share can mean fiber is not built, or that home listings are absent from the filing.</p>
     <figure class="chart">
   <svg viewBox="0 0 358 254" role="img" aria-labelledby="fiber-top-10-title fiber-top-10-desc" aria-label="Top 10 US states by residential fiber availability at 100/20 Mbps, June 30, 2026">
     
@@ -341,20 +341,35 @@
   </table></div>
     <h3>States where the filed share fell</h3>
     <div class="table-wrap study"><table>
-    <caption class="fine">States with a lower filed residential fiber share at 100/20 Mbps on June 30, 2026 than on December 31, 2025.</caption>
-    <thead><tr><th scope="col">State</th><th scope="col" class="num">Fiber at 100/20, December 31, 2025</th><th scope="col" class="num">Fiber at 100/20, June 30, 2026</th><th scope="col" class="num">Change</th></tr></thead>
+    <caption class="fine">States with a lower filed residential fiber share at 100/20 Mbps on June 30, 2026 than on December 31, 2025, beside the change in the filed business share over the same six months.</caption>
+    <thead><tr><th scope="col">State</th><th scope="col" class="num">Homes with fiber</th><th scope="col" class="num">Homes, change</th><th scope="col" class="num">Businesses, change</th></tr></thead>
     <tbody>
-      <tr><th scope="row">Iowa</th><td class="num">73.00%</td><td class="num">61.86%</td><td class="num">-11.14 pp</td></tr>
-      <tr><th scope="row">South Dakota</th><td class="num">65.62%</td><td class="num">58.45%</td><td class="num">-7.17 pp</td></tr>
-      <tr><th scope="row">Minnesota</th><td class="num">54.87%</td><td class="num">50.14%</td><td class="num">-4.73 pp</td></tr>
-      <tr><th scope="row">Indiana</th><td class="num">63.05%</td><td class="num">58.77%</td><td class="num">-4.27 pp</td></tr>
-      <tr><th scope="row">Nebraska</th><td class="num">77.92%</td><td class="num">76.73%</td><td class="num">-1.19 pp</td></tr>
-      <tr><th scope="row">Kentucky</th><td class="num">66.32%</td><td class="num">65.21%</td><td class="num">-1.11 pp</td></tr>
-      <tr><th scope="row">Illinois</th><td class="num">40.37%</td><td class="num">39.83%</td><td class="num">-0.54 pp</td></tr>
-      <tr><th scope="row">Rhode Island</th><td class="num">83.16%</td><td class="num">82.69%</td><td class="num">-0.47 pp</td></tr>
-      <tr><th scope="row">North Dakota</th><td class="num">69.91%</td><td class="num">69.60%</td><td class="num">-0.31 pp</td></tr>
+      <tr><th scope="row">Iowa</th><td class="num">73.00% to 61.86%</td><td class="num">-11.14 pp</td><td class="num">+0.28 pp</td></tr>
+      <tr><th scope="row">South Dakota</th><td class="num">65.62% to 58.45%</td><td class="num">-7.17 pp</td><td class="num">-1.91 pp</td></tr>
+      <tr><th scope="row">Minnesota</th><td class="num">54.87% to 50.14%</td><td class="num">-4.73 pp</td><td class="num">+0.95 pp</td></tr>
+      <tr><th scope="row">Indiana</th><td class="num">63.05% to 58.77%</td><td class="num">-4.27 pp</td><td class="num">+1.80 pp</td></tr>
+      <tr><th scope="row">Nebraska</th><td class="num">77.92% to 76.73%</td><td class="num">-1.19 pp</td><td class="num">+0.78 pp</td></tr>
+      <tr><th scope="row">Kentucky</th><td class="num">66.32% to 65.21%</td><td class="num">-1.11 pp</td><td class="num">+3.41 pp</td></tr>
+      <tr><th scope="row">Illinois</th><td class="num">40.37% to 39.83%</td><td class="num">-0.54 pp</td><td class="num">+2.73 pp</td></tr>
+      <tr><th scope="row">Rhode Island</th><td class="num">83.16% to 82.69%</td><td class="num">-0.47 pp</td><td class="num">+0.65 pp</td></tr>
+      <tr><th scope="row">North Dakota</th><td class="num">69.91% to 69.60%</td><td class="num">-0.31 pp</td><td class="num">-0.51 pp</td></tr>
     </tbody>
   </table></div>
+    <h3 id="missing-home-listings">Why some falls may not be lost fiber</h3>
+    <p>We looked at six counties where the home figure fell sharply. In each one, a provider that listed the same share of homes and businesses in the December 2025 filing lists businesses only in the June 2026 filing. That provider's home share went to zero. Its business share did not fall.</p>
+    <div class="table-wrap study"><table>
+    <caption class="fine">Six counties read on the FCC National Broadband Map on December 23, 2026. Share of units with fiber at 100/20 Mbps, December 31, 2025 to June 30, 2026. Picked as examples, not a full list.</caption>
+    <thead><tr><th scope="col">County</th><th scope="col" class="num">Homes with fiber</th><th scope="col" class="num">Businesses with fiber</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Leon County, Florida</th><td class="num">57.56% to 5.19%</td><td class="num">58.29% to 58.42%</td></tr>
+      <tr><th scope="row">Scott County, Iowa</th><td class="num">84.78% to 33.76%</td><td class="num">85.09% to 85.72%</td></tr>
+      <tr><th scope="row">Fayette County, Kentucky</th><td class="num">76.59% to 29.81%</td><td class="num">76.68% to 77.86%</td></tr>
+      <tr><th scope="row">Cumberland County, North Carolina</th><td class="num">65.45% to 35.70%</td><td class="num">65.69% to 67.96%</td></tr>
+      <tr><th scope="row">Craven County, North Carolina</th><td class="num">71.24% to 55.39%</td><td class="num">71.60% to 72.85%</td></tr>
+      <tr><th scope="row">Pitt County, North Carolina</th><td class="num">59.43% to 41.86%</td><td class="num">59.58% to 63.41%</td></tr>
+    </tbody>
+  </table></div>
+    <p>The FCC data does not say why, and we have not confirmed the reason with the provider. The provider may have left the homes out, or may no longer sell to homes itself. Later filings may or may not show them. Two of the six counties, in Iowa and Kentucky, are in states from the table above. This does not explain every state: in South Dakota and North Dakota the business share fell too. The national home figure may also be low for this reason. For one county in detail, see <a href="/research/florida-fiber-expansion-2026/#leon-county-gap">why Leon County, Florida shows a low figure</a>.</p>
 
     <h2>Every state and the District of Columbia</h2>
     <p>Each state and District of Columbia row has a stable anchor, such as <a href="#texas">Texas</a>, <a href="#florida">Florida</a>, <a href="#new-york">New York</a> or <a href="#district-of-columbia">District of Columbia</a>, so a citation can point at one geography.</p>
@@ -427,14 +442,14 @@
     <p>Where fiber is already filed at most homes, the remaining work is take-up on addresses that can already order. Where the filed fiber share is still low, a provider that is still building needs a plan for the first streets that become serviceable, not a national average. Providers expanding across several states can start with <a href="/providers/">what a nationwide field sales partner does</a>, plan a launch on <a href="/providers/new-market-launch/">new-market fiber launch</a>, read how BEAD awardees convert funded passings on <a href="/providers/bead-awardees/">BEAD awardees and subgrantees</a>, read how cooperative builds are worked on <a href="/providers/electric-cooperative-fiber/">electric cooperatives and BEAD networks</a>, read how overbuild streets are worked on <a href="/providers/overbuild-conversion/">fiber overbuild conversion</a>, check launch readiness on the <a href="/tools/field-sales-partner-readiness/">field sales partner readiness scorecard</a>, send the markets on the <a href="/partner-with-us/">partner application</a>, or read the county detail in the <a href="/research/florida-fiber-expansion-2026/">Florida fiber expansion brief</a>.</p>
 
     <h2>How these numbers were read</h2>
-    <p>State, District of Columbia and national fiber shares come from the FCC Fixed Broadband Summary by Geography file for state and county geographies, downloaded from the FCC National Broadband Map data download on December 19, 2026. The June 2026 filename is bdc_us_fixed_broadband_summary_by_geography_J26_08dec2026.zip, availability as of June 30, 2026, file published December 8, 2026. The prior vintage filename is bdc_us_fixed_broadband_summary_by_geography_D25_01dec2026.zip, availability as of December 31, 2025, file published December 1, 2026, downloaded December 19, 2026. Rows used here are area type Total, technology Fiber, and residential (R). Availability is what providers filed. It is not a subscription count, a speed test, or a promise that a given address can order. Percentage-point change is the June 2026 FCC share minus the December 2025 FCC share, multiplied by 100 and rounded to two decimals.</p>
+    <p>State, District of Columbia and national fiber shares come from the FCC Fixed Broadband Summary by Geography file for state and county geographies, downloaded from the FCC National Broadband Map data download on December 19, 2026. The June 2026 filename is bdc_us_fixed_broadband_summary_by_geography_J26_08dec2026.zip, availability as of June 30, 2026, file published December 8, 2026. The prior vintage filename is bdc_us_fixed_broadband_summary_by_geography_D25_01dec2026.zip, availability as of December 31, 2025, file published December 1, 2026, downloaded December 19, 2026. Rows used here are area type Total, technology Fiber, and residential (R). The business shares and the six counties were read on the FCC National Broadband Map on December 23, 2026, from its area summary and provider table. Availability is what providers filed. It is not a subscription count, a speed test, or a promise that a given address can order. Percentage-point change is the June 2026 FCC share minus the December 2025 FCC share, multiplied by 100 and rounded to two decimals.</p>
     <p>BEAD allocations come from the NTIA announcement of state allocations, fetched on December 19, 2026. Formal notices of allocation followed on June 30, 2023. This page lists the 50 states and the District of Columbia. It does not list the territories that appear on the same NTIA page.</p>
     <p>BEAD Final Proposal and implementation status was fetched on December 19, 2026 from NTIA pages only. The Progress Dashboard page is dated November 3, 2026. The Supplemental Deployment dashboard image is dated December 15, 2026. Counts on this page are the denominators NTIA published: 56 states and territories for Final Proposal approval, and 47 states and territories that had opened the supplemental abbreviated challenge process.</p>
     <p>Sources: <a href="https://broadbandmap.fcc.gov/data-download/nationwide-data">FCC National Broadband Map data download</a>, <a href="https://broadbandmap.fcc.gov/">FCC National Broadband Map</a>, the <a href="https://broadbandusa.ntia.gov/news/latest-news/biden-harris-administration-announces-state-allocations-4245-billion-high-speed">NTIA BEAD state allocations announcement</a>, the <a href="https://broadbandusa.ntia.gov/funding-programs/broadband-equity-access-and-deployment-bead-program">NTIA BEAD program page</a>, the <a href="https://www.ntia.gov/funding-programs/internet-all/broadband-equity-access-and-deployment-bead-program/progress-dashboard">NTIA BEAD Progress Dashboard</a>, and the <a href="https://broadbandusa.ntia.gov/funding-programs/broadband-equity-access-and-deployment-bead-program/SDPN_Progress_Dashboard">NTIA Supplemental Deployment Progress Dashboard</a>.</p>
 
     <h2>Limits</h2>
     <ul class="ticks">
-      <li>Two FCC vintages: availability as of December 31, 2025 and June 30, 2026. Later filings can revise a state share even where no line was removed.</li>
+      <li>Two FCC vintages: availability as of December 31, 2025 and June 30, 2026. Later filings can revise a state share even where no line was removed. In some counties a provider that listed homes in December 2025 lists none in June 2026; see <a href="#missing-home-listings">why some falls may not be lost fiber</a>.</li>
       <li>The FCC national row includes territories, so its residential-unit count is larger than the sum of the 50 states and the District of Columbia.</li>
       <li>Fiber unit counts on this page are calculated from the FCC share and the FCC unit count. They are not a second official count.</li>
       <li>BEAD allocations describe funding announced in 2023. They do not say the fiber is already in service.</li>
@@ -443,11 +458,11 @@
     </ul>
 
     <h2 id="reporters">For reporters and researchers</h2>
-    <p>Three findings, all from the tables above and the <a href="/research/us-fiber-expansion-2026/us-fiber-expansion-2026.csv">state CSV</a>:</p>
+    <p>Three findings, all from the tables above. The home figures are also in the <a href="/research/us-fiber-expansion-2026/us-fiber-expansion-2026.csv">state CSV</a>:</p>
     <ul class="ticks">
       <li>Internet providers reported fiber at 100/20 Mbps available at 57.12% of US residential units (houses and apartments) as of June 30, 2026, up from 55.81% six months earlier.</li>
       <li>The filed share rose in 41 states and the District of Columbia. The largest gains were Wyoming (8.19 points), New Hampshire (5.53 points) and West Virginia (5.00 points).</li>
-      <li>It fell in 9 states, most in Iowa (11.14 points). A lower figure is a change in the filed data, which can include the FCC's count of units. It does not show that homes lost service.</li>
+      <li>It fell in 9 states, most in Iowa (11.14 points). In 7 of those 9, the filed share of businesses with fiber rose. We also checked six counties, two of them in those nine states (Iowa and Kentucky). In each, one provider's home listings are absent from the June filing. Read the falls as a change in what was filed, not as proof that homes lost fiber.</li>
     </ul>
     <p><strong>What this data cannot tell you:</strong> how many homes subscribe, how fast a connection runs, whether a given address can order today, or how many homes were built in six months. It is what providers filed with the FCC.</p>
     <p><strong>One-line credit:</strong> Source: Ascent Vision LLC analysis of FCC Broadband Data Collection filings (ascentvision.org).</p>

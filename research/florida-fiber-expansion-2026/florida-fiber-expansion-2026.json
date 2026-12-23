@@ -67,7 +67,42 @@
     "fiber_pct_1000_100": 4.13,
     "fiber_units_100_20_calculated": 7985,
     "bead_provisional_locations": 1114,
-    "bead_fiber_locations": 608
+    "bead_fiber_locations": 608,
+    "filing_note": "Leon County share of units with fiber (technology code 50) at 100/20 Mbps, area type Total, by FCC filing. Two providers list the same share of homes and businesses in the December 2025 filing and list businesses only in the June 2026 filing. The reason is not stated in the FCC data.",
+    "filings": [
+      {
+        "vintage": "2024-12-31",
+        "label": "December 31, 2024",
+        "homes_share": 0.530972486,
+        "homes_pct": 53.1,
+        "business_share": 0.502078949,
+        "business_pct": 50.21
+      },
+      {
+        "vintage": "2025-06-30",
+        "label": "June 30, 2025",
+        "homes_share": 0.533242937,
+        "homes_pct": 53.32,
+        "business_share": 0.573774057,
+        "business_pct": 57.38
+      },
+      {
+        "vintage": "2025-12-31",
+        "label": "December 31, 2025",
+        "homes_share": 0.57556433,
+        "homes_pct": 57.56,
+        "business_share": 0.582909058,
+        "business_pct": 58.29
+      },
+      {
+        "vintage": "2026-06-30",
+        "label": "June 30, 2026",
+        "homes_share": 0.051866479,
+        "homes_pct": 5.19,
+        "business_share": 0.584210766,
+        "business_pct": 58.42
+      }
+    ]
   },
   "rows": [
     {
